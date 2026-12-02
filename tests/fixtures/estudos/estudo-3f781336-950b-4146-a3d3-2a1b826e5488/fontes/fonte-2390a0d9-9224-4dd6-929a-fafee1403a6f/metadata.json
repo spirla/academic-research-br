@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "source_id": "fonte-2390a0d9-9224-4dd6-929a-fafee1403a6f",
+  "work_id": "caso-sintetico-revisao-ia-en",
+  "title": "Caso sintético — fonte em inglês",
+  "language": "en",
+  "format": "text",
+  "variant": {
+    "kind": "original",
+    "related_source_id": null
+  },
+  "input_filename": "source-en-synthetic.txt",
+  "stored_relative_path": "fontes/fonte-2390a0d9-9224-4dd6-929a-fafee1403a6f/original.txt",
+  "content_sha256": "e6ae52eb0bb7bdb532779e38930cb829e7b6f82494eeaea0074d36bc19856b32",
+  "access": {
+    "scope": "full_text",
+    "observed_at": "2026-09-13T12:03:07+00:00",
+    "read_bytes": 323,
+    "unicode_characters": 323,
+    "line_count": 7
+  },
+  "extraction": {
+    "status": "available",
+    "encoding": "utf-8",
+    "locator_scheme": "line",
+    "limitations": {
+      "ocr": "not_performed",
+      "tables": "structure_not_validated",
+      "pagination": "source_pages_unavailable; use stored line locators"
+    }
+  },
+  "notice": "Estrutura e identidade registradas; o JSON não certifica qualidade, apoio semântico, autoria, originalidade ou validade científica."
+}

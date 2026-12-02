@@ -1,0 +1,4 @@
+interface:
+  display_name: "Configuração acadêmica"
+  short_description: "Registra dados, pastas e o segundo cérebro acadêmico"
+  default_prompt: "Use $academico-configurar para configurar o plugin acadêmico nesta máquina."

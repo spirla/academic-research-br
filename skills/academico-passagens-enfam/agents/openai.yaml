@@ -1,0 +1,4 @@
+interface:
+  display_name: "Passagens ENFAM"
+  short_description: "Pesquisa voos e prepara formulários sem enviar"
+  default_prompt: "Use $academico-passagens-enfam para preparar as passagens desta atividade e deixar o formulário preenchido para eu enviar."

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "version": 2,
+  "current_argument_id": "argumento-b2225402-a713-4dde-bf79-38d6a9ffcc07",
+  "history": [
+    {
+      "argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+      "argument_version": 1,
+      "status": "superseded",
+      "study_version": 1,
+      "note_ids": [
+        "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109"
+      ]
+    },
+    {
+      "argument_id": "argumento-b2225402-a713-4dde-bf79-38d6a9ffcc07",
+      "argument_version": 2,
+      "status": "active",
+      "study_version": 1,
+      "note_ids": [
+        "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+        "fichamento-5abb23a3-e354-4476-88a9-108b59527e5f",
+        "fichamento-8e6ccaad-838e-457f-b2a8-a5680b3625ab"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "evt-argumento-35abef56-bce8-4f30-b6a6-552c6de3050b",
+      "kind": "argument_recorded",
+      "argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+      "origin": "model_derived",
+      "recorded_at": "2026-09-13T12:40:04+00:00"
+    },
+    {
+      "event_id": "evt-reabertura-f9761209-2e76-4ffd-b8a2-129ceeaa6708",
+      "kind": "dependent_reopened",
+      "record_ids": [
+        "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504"
+      ],
+      "superseded_argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+      "change_kinds": [
+        "evidence",
+        "interpretation"
+      ],
+      "reason": "A base passa de um fichamento parcial para três, acrescentando uma fonte contrária à universalidade da precisão e um resumo apenas contextual. O confronto semântico retira da tese universal qualquer função de conclusão e delimita o argumento à coexistência possível de melhora relatada localizada e erros persistentes, sem causalidade nem identificação textual de IA. A pergunta permanece igual; não houve nova decisão observada do pesquisador.",
+      "source_event_ids": [],
+      "origin": "model_derived",
+      "recorded_at": "2026-09-13T12:41:56+00:00"
+    },
+    {
+      "event_id": "evt-argumento-5882ea51-d989-42e7-81e3-582a91f0a72b",
+      "kind": "argument_recorded",
+      "argument_id": "argumento-b2225402-a713-4dde-bf79-38d6a9ffcc07",
+      "origin": "model_derived",
+      "recorded_at": "2026-09-13T12:41:56+00:00"
+    }
+  ],
+  "notice": "O histórico registra operações e origens informadas; não certifica julgamento acadêmico nem autentica identidade humana."
+}

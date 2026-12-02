@@ -1,0 +1,15 @@
+{
+  "name": "academic-research-br",
+  "version": "3.3.0",
+  "description": "Percurso local e retomável para pesquisa acadêmica com participação humana visível.",
+  "author": {
+    "name": "Academic Research BR"
+  },
+  "keywords": [
+    "academic",
+    "research",
+    "pesquisa",
+    "escrita"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,12 @@
+{
+  "linhas": [
+    "ESCOLA NACIONAL DE FORMAÇÃO E APERFEIÇOAMENTO DE MAGISTRADOS",
+    "MINISTRO SÁLVIO DE FIGUEIREDO TEIXEIRA — ENFAM",
+    "MESTRADO PROFISSIONAL EM DIREITO"
+  ],
+  "campos": [
+    ["Disciplina", "Nome da disciplina"],
+    ["Docente", "Nome do docente"],
+    ["Discente", "Nome do discente"]
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "note_id": "fichamento-5abb23a3-e354-4476-88a9-108b59527e5f",
+  "source_id": "fonte-fe5d73a3-92d2-4066-89a2-0630a513de1f",
+  "source_sha256": "2d43592780bf5bccda9c4dc93430ad3ac483533cb37357f36dcadbba5a6f7e93",
+  "source_reference": {
+    "work_id": "caso-sintetico-revisao-ia-resumo",
+    "title": "Caso sintético — resumo",
+    "language": "pt",
+    "stored_relative_path": "fontes/fonte-fe5d73a3-92d2-4066-89a2-0630a513de1f/original.txt",
+    "access": {
+      "scope": "abstract",
+      "observed_at": "2026-09-13T12:03:07+00:00",
+      "read_bytes": 277,
+      "unicode_characters": 267,
+      "line_count": 7
+    }
+  },
+  "claim": "CASO SINTÉTICO: IA melhora toda revisão acadêmica.",
+  "support": "contextual",
+  "passage": {
+    "text": "O documento descreve preferências de formatação da interface.",
+    "start_line": 5,
+    "end_line": 5,
+    "locator_status": "verified_against_ingested_text"
+  },
+  "source_position": "O resumo informa que o documento aborda preferências de formatação da interface.",
+  "interpretation": "Vínculo apenas contextual: preferências de interface não demonstram melhora de revisão acadêmica, precisão ou causalidade. Não há apoio semântico à afirmação universal nem evidência contrária a ela nesta passagem.",
+  "hypothesis": null,
+  "assessment": {
+    "relevance": {
+      "status": "examined",
+      "text": "Pertinência periférica, limitada ao tema de interface; não informa resultados de revisão acadêmica."
+    },
+    "method": {
+      "status": "not_examined",
+      "text": "Não examinado: o arquivo é somente resumo e declara ausência de acesso ao método e aos resultados integrais (linha 7)."
+    },
+    "limitations": {
+      "status": "examined",
+      "text": "Foram lidas as 7 linhas do resumo, sem acesso ao texto integral, ao método, aos resultados integrais ou à paginação da obra. Não se pode avaliar a qualidade do estudo a partir desta descrição temática."
+    },
+    "quality_status": "provisional"
+  },
+  "field_origins": {
+    "passage": "source_literal",
+    "source_position": "model_derived",
+    "interpretation": "model_derived",
+    "hypothesis": "model_proposal",
+    "assessment": "model_derived"
+  },
+  "recorded_at": "2026-09-13T12:04:02+00:00",
+  "notice": "O localizador literal foi conferido; apoio, interpretação e avaliação são julgamentos acadêmicos registrados, não certificados pelo JSON."
+}

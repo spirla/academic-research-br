@@ -1,0 +1,27 @@
+{
+  "name": "academic-research-br",
+  "version": "3.3.0",
+  "description": "Percurso local e retomável para pesquisa acadêmica com participação humana visível.",
+  "author": {
+    "name": "Academic Research BR"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Pesquisa Acadêmica",
+    "shortDescription": "Coordena pesquisa acadêmica local e retomável.",
+    "longDescription": "Conduz estudos amplos ou pontuais da delimitação à auditoria, com bibliografia PT/EN, corpus PDF/MD, fontes, análises, escrita, revisão e decisões humanas rastreáveis.",
+    "developerName": "Academic Research BR",
+    "category": "Productivity",
+    "capabilities": [
+      "Registros e versões locais",
+      "Bibliografia configurável PT/EN",
+      "Corpus PDF e Markdown",
+      "Fichamento e argumento",
+      "Análise proporcional",
+      "Escrita, roast e auditoria"
+    ],
+    "defaultPrompt": [
+      "Ajude-me a abrir ou retomar um estudo, usar somente as etapas pertinentes e preservar fontes, escolhas, pendências e versões."
+    ]
+  }
+}

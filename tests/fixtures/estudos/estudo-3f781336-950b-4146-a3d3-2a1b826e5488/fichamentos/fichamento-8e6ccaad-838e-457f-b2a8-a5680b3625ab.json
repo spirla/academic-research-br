@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "note_id": "fichamento-8e6ccaad-838e-457f-b2a8-a5680b3625ab",
+  "source_id": "fonte-2390a0d9-9224-4dd6-929a-fafee1403a6f",
+  "source_sha256": "e6ae52eb0bb7bdb532779e38930cb829e7b6f82494eeaea0074d36bc19856b32",
+  "source_reference": {
+    "work_id": "caso-sintetico-revisao-ia-en",
+    "title": "Caso sintético — fonte em inglês",
+    "language": "en",
+    "stored_relative_path": "fontes/fonte-2390a0d9-9224-4dd6-929a-fafee1403a6f/original.txt",
+    "access": {
+      "scope": "full_text",
+      "observed_at": "2026-09-13T12:03:07+00:00",
+      "read_bytes": 323,
+      "unicode_characters": 323,
+      "line_count": 7
+    }
+  },
+  "claim": "CASO SINTÉTICO: IA melhora toda revisão acadêmica.",
+  "support": "contrary",
+  "passage": {
+    "text": "The observations contradict the claim that every revision became more accurate: several revisions preserved the original error.",
+    "start_line": 5,
+    "end_line": 5,
+    "locator_status": "verified_against_ingested_text"
+  },
+  "source_position": "A fonte afirma que várias revisões mantiveram o erro original e que as observações contradizem a melhora universal de precisão.",
+  "interpretation": "Vínculo contrário à afirmação universal quando melhora significa maior precisão ou correção do erro original. Não permite concluir que nenhuma revisão melhorou, nem excluir ganhos em outras dimensões; tampouco identifica IA ou demonstra efeito causal.",
+  "hypothesis": null,
+  "assessment": {
+    "relevance": {
+      "status": "examined",
+      "text": "Relevante como contraponto à universalidade da melhora na dimensão de precisão."
+    },
+    "method": {
+      "status": "not_examined",
+      "text": "Não são apresentados desenho, número de revisões, critério de precisão, grupo de comparação ou procedimento de observação; o método não pôde ser avaliado."
+    },
+    "limitations": {
+      "status": "examined",
+      "text": "A fonte não mede efeitos de longo prazo (linha 7). Foram lidas as 7 linhas do texto integral sintético, mas não há dados detalhados que permitam verificar as observações ou generalizar além do caso."
+    },
+    "quality_status": "provisional"
+  },
+  "field_origins": {
+    "passage": "source_literal",
+    "source_position": "model_derived",
+    "interpretation": "model_derived",
+    "hypothesis": "model_proposal",
+    "assessment": "model_derived"
+  },
+  "recorded_at": "2026-09-13T12:04:02+00:00",
+  "notice": "O localizador literal foi conferido; apoio, interpretação e avaliação são julgamentos acadêmicos registrados, não certificados pelo JSON."
+}

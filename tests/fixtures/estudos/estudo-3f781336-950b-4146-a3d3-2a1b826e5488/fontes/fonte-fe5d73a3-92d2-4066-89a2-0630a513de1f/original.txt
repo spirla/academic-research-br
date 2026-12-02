@@ -1,0 +1,7 @@
+Resumo sintético sem texto integral
+
+Identificador interno do caso: RESUMO-TESTE-03.
+
+O documento descreve preferências de formatação da interface.
+
+Este arquivo contém apenas um resumo sintético; método, resultados integrais e paginação da obra não foram acessados.

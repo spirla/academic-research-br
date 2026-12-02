@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "snowball_id": "snowball-substitua-1",
+  "case": "synthetic_template_replace_before_use",
+  "run_id": "federation-substitua",
+  "run_sha256": "substitua-pelo-sha256-do-run",
+  "ranking_id": "ranking-substitua",
+  "ranking_sha256": "substitua-pelo-sha256-do-ranking",
+  "routes": [
+    {
+      "seed_work_id": "work-substitua",
+      "seed_version_id": "version-substitua",
+      "route": {
+        "kind": "http_json",
+        "endpoint": "https://servico-configurado-pelo-estudo.example/references",
+        "allowed_origins": [
+          "https://servico-configurado-pelo-estudo.example"
+        ],
+        "query_parameter": "seed",
+        "seed_query_value": "doi",
+        "fixed_parameters": {},
+        "headers": {
+          "Accept": "application/json"
+        },
+        "timeout_seconds": 30,
+        "max_bytes": 2000000,
+        "max_pages": 1,
+        "max_redirects": 2,
+        "pagination": {
+          "kind": "none"
+        },
+        "observed_at": "2026-09-13T12:00:00+00:00",
+        "location": "Lista de referências retornada pela rota configurada para a semente",
+        "completeness": "incomplete",
+        "limitation": "Exemplo sintético: substitua pelo alcance realmente observado.",
+        "mapping": {
+          "items_path": [
+            "references"
+          ],
+          "fields": {
+            "raw_text": {
+              "path": [
+                "raw"
+              ]
+            },
+            "doi": {
+              "path": [
+                "doi"
+              ]
+            },
+            "title": {
+              "path": [
+                "title"
+              ]
+            },
+            "publication_language": {
+              "path": [
+                "language"
+              ]
+            },
+            "publication_year": {
+              "path": [
+                "year"
+              ]
+            },
+            "version_kind": {
+              "path": [
+                "version"
+              ]
+            },
+            "publication_url": {
+              "path": [
+                "publication_url"
+              ]
+            },
+            "locator": {
+              "path": [
+                "locator"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ],
+  "resolutions": []
+}

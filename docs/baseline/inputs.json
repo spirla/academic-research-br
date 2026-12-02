@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "15bad90c8bedceb1d80c32bf7d3aa50b58b8128a",
+  "status": "initial-input-register-not-completion-of-lab-review",
+  "inputs": [
+    {
+      "id": "plano-local",
+      "base": "project",
+      "relative_path": "PLANO-METODO-ESCRITA-IA.md",
+      "sha256": "6c3323324f467e6846f36407bb73ac584887903dd77cfe4fef2996681ac98f19",
+      "purpose": "Método consolidado e limites de autoria",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    },
+    {
+      "id": "spec-1.4",
+      "base": "project",
+      "relative_path": ".scratch/plugin-v01/spec.md",
+      "sha256": "5777fdcf9990efe36cc24336a8960ceae21f87a1cedfd4a2dee2a8b2a06cd075",
+      "purpose": "Contratos funcionais e comportamentos exigidos",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    },
+    {
+      "id": "plano-tickets",
+      "base": "project",
+      "relative_path": "docs/superpowers/plans/2026-09-12-plugin-v01-tickets.md",
+      "sha256": "ff8318ec62d6b78e9595c7b247813cce81bedccc7667281ec9614c32c1df3fff",
+      "purpose": "Decomposição e requisitos adicionais",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    },
+    {
+      "id": "dossie-do-laboratorio",
+      "base": "review-lab",
+      "relative_path": "research/DOSSIE-PROXIMO-PROJETO.md",
+      "sha256": "d615ea2be3fa17be24921e27222ae927d4731f80d8c1b8698eb29e5846595f02",
+      "purpose": "Síntese documental anterior; não comprova execução",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    },
+    {
+      "id": "wenyu-escrita",
+      "base": "review-lab",
+      "relative_path": "sources/repos/wenyuchiou--academic-writing-skills/skills/academic-writing-skills/SKILL.md",
+      "sha256": "58c06d7b359a8cd41aa7a0c75024b7bb1f7403c7778a7cdcb71b645c2c527ea9",
+      "purpose": "Objeto de estudo anterior: modalidades e contratos de escrita",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    },
+    {
+      "id": "matt-to-spec",
+      "base": "review-lab",
+      "relative_path": "sources/repos/mattpocock--skills/skills/engineering/to-spec/SKILL.md",
+      "sha256": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
+      "purpose": "Objeto de estudo anterior: especificação e entregas",
+      "use": "reference-only",
+      "copied_into_runtime": false
+    }
+  ]
+}

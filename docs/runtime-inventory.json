@@ -1,0 +1,449 @@
+{
+  "schema_version": 2,
+  "plugin_version": "3.3.0",
+  "inventory_state": "isolated_build_verified",
+  "observed_on": "2026-10-16",
+  "observed_git_head": "76cf8aa563f315d11b6cbabe258a632db1b4d128",
+  "purpose": "Distribuições isoladas de pesquisa acadêmica e apoio a passagens ENFAM para Codex, Claude Code e Antigravity.",
+  "package_license": {
+    "status": "declared",
+    "file": "LICENSE",
+    "terms": "MIT com restrição de uso não comercial",
+    "limit": "Licenças de referências documentais não se estendem ao produto inteiro; ver docs/PROVENIENCIA.md."
+  },
+  "common_runtime_files": [
+    "pyproject.toml",
+    "scripts/academic-research",
+    "academic_research/__init__.py",
+    "academic_research/__main__.py",
+    "academic_research/abnt_docx.py",
+    "academic_research/acquisition.py",
+    "academic_research/analysis.py",
+    "academic_research/argument.py",
+    "academic_research/audit.py",
+    "academic_research/bibliography.py",
+    "academic_research/coordinator.py",
+    "academic_research/corpus.py",
+    "academic_research/discussion.py",
+    "academic_research/federation.py",
+    "academic_research/fichamento.py",
+    "academic_research/gates.py",
+    "academic_research/model_policy.py",
+    "academic_research/orchestration.py",
+    "academic_research/repository.py",
+    "academic_research/revision.py",
+    "academic_research/roast.py",
+    "academic_research/snowball.py",
+    "academic_research/sources.py",
+    "academic_research/writing.py",
+    "references/nucleo-academico.md",
+    "references/orientacoes-academicas.md",
+    "references/orquestracao.md",
+    "references/fase-final-de-prosa.md"
+  ],
+  "targets": {
+    "codex": {
+      "status": "buildable_isolated",
+      "manifest_source": ".codex-plugin/plugin.json",
+      "manifest_destination": ".codex-plugin/plugin.json",
+      "harness_source": "adapters/codex.md",
+      "harness_destination": "references/harness.md",
+      "host_files": [
+        "examples/codex-agents/academico-redator.toml",
+        "examples/codex-agents/academico-advisor.toml",
+        "examples/codex-agents/academico-mecanico.toml"
+      ]
+    },
+    "claude": {
+      "status": "buildable_isolated",
+      "manifest_source": ".claude-plugin/plugin.json",
+      "manifest_destination": ".claude-plugin/plugin.json",
+      "harness_source": "adapters/claude.md",
+      "harness_destination": "references/harness.md",
+      "host_files": [
+        "agents/executor.md",
+        "agents/advisor.md"
+      ]
+    },
+    "cursor": {
+      "status": "buildable_isolated",
+      "manifest_source": ".cursor-plugin/plugin.json",
+      "manifest_destination": ".cursor-plugin/plugin.json",
+      "harness_source": "adapters/cursor.md",
+      "harness_destination": "references/harness.md"
+    },
+    "antigravity": {
+      "status": "buildable_isolated",
+      "manifest_source": "plugin.json",
+      "manifest_destination": "plugin.json",
+      "harness_source": "adapters/antigravity.md",
+      "harness_destination": "references/harness.md"
+    }
+  },
+  "skills": {
+    "academico-projeto": [
+      "skills/academico-projeto/SKILL.md",
+      "skills/academico-projeto/agents/openai.yaml",
+      "skills/academico-projeto/references/auditoria-final.md",
+      "skills/academico-projeto/references/percurso-integrado.md",
+      "skills/academico-projeto/references/registro-e-cli.md",
+      "skills/academico-projeto/references/repositorio-artigo.md"
+    ],
+    "academico-grilling": [
+      "skills/academico-grilling/SKILL.md",
+      "skills/academico-grilling/agents/openai.yaml",
+      "skills/academico-grilling/references/discussao-e-cli.md"
+    ],
+    "academico-debate": [
+      "skills/academico-debate/SKILL.md",
+      "skills/academico-debate/agents/openai.yaml"
+    ],
+    "academico-bibliografia": [
+      "skills/academico-bibliografia/SKILL.md",
+      "skills/academico-bibliografia/agents/openai.yaml",
+      "skills/academico-bibliografia/references/aquisicao-zotero.md",
+      "skills/academico-bibliografia/references/federacao-ranking-consensus.md",
+      "skills/academico-bibliografia/references/registro-bibliografia.md",
+      "skills/academico-bibliografia/references/snowball-uma-camada.md"
+    ],
+    "academico-fichamento": [
+      "skills/academico-fichamento/SKILL.md",
+      "skills/academico-fichamento/agents/openai.yaml",
+      "skills/academico-fichamento/references/arquivo-e-gates.md",
+      "skills/academico-fichamento/references/cabecalho.exemplo.json",
+      "skills/academico-fichamento/references/corpus-pdf-md.md",
+      "skills/academico-fichamento/references/exemplo.md",
+      "skills/academico-fichamento/references/exportacao-word-zotero.md",
+      "skills/academico-fichamento/references/fontes-e-cli.md",
+      "skills/academico-fichamento/references/revisao-de-ficha.md",
+      "skills/academico-fichamento/references/leitura-e-selecao.md"
+    ],
+    "academico-argumento": [
+      "skills/academico-argumento/SKILL.md",
+      "skills/academico-argumento/agents/openai.yaml",
+      "skills/academico-argumento/references/mapa-e-cli.md"
+    ],
+    "academico-analise": [
+      "skills/academico-analise/SKILL.md",
+      "skills/academico-analise/agents/openai.yaml",
+      "skills/academico-analise/references/analise-e-cli.md"
+    ],
+    "academico-escrita": [
+      "skills/academico-escrita/SKILL.md",
+      "skills/academico-escrita/agents/openai.yaml",
+      "skills/academico-escrita/references/escrita-e-cli.md",
+      "skills/academico-escrita/references/gates-escrita-v1.json",
+      "skills/academico-escrita/references/gates-escrita-v2.json",
+      "skills/academico-escrita/references/gates-escrita-v2.1.json",
+      "skills/academico-escrita/references/gates-escrita-v2.2.json",
+      "skills/academico-escrita/references/gates-escrita-v2.3.json",
+      "skills/academico-escrita/references/gates-escrita-v2.4.json",
+      "skills/academico-escrita/references/gates-escrita.md",
+      "skills/academico-escrita/references/prosa-academica.md"
+    ],
+    "academico-roast": [
+      "skills/academico-roast/SKILL.md",
+      "skills/academico-roast/references/parecer-e-cli.md"
+    ],
+    "academico-revisao": [
+      "skills/academico-revisao/SKILL.md",
+      "skills/academico-revisao/references/auditoria-e-cli.md",
+      "skills/academico-revisao/references/decisoes-e-cli.md",
+      "skills/academico-revisao/references/gates-escrita.md"
+    ],
+    "academico-formatacao-abnt": [
+      "skills/academico-formatacao-abnt/SKILL.md",
+      "skills/academico-formatacao-abnt/agents/openai.yaml",
+      "skills/academico-formatacao-abnt/references/conferencia-docx-e-cli.md",
+      "skills/academico-formatacao-abnt/references/normas-e-regras.md",
+      "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
+      "skills/academico-formatacao-abnt/references/roteiro-leitura-manual.md"
+    ],
+    "academico-passagens-enfam": [
+      "skills/academico-passagens-enfam/SKILL.md",
+      "skills/academico-passagens-enfam/agents/openai.yaml"
+    ],
+    "academico-configurar": [
+      "skills/academico-configurar/SKILL.md",
+      "skills/academico-configurar/agents/openai.yaml"
+    ],
+    "academico-enfam-organizar": [
+      "skills/academico-enfam-organizar/SKILL.md",
+      "skills/academico-enfam-organizar/agents/openai.yaml",
+      "skills/academico-enfam-organizar/scripts/notas_dos_materiais.py"
+    ]
+  },
+  "writing_gates": {
+    "operational_ruleset": "skills/academico-escrita/references/gates-escrita-v2.4.json",
+    "operational_ruleset_version": "2.4.0",
+    "operational_reading_reference": "skills/academico-escrita/references/prosa-academica.md",
+    "historical_rulesets_not_read_by_runtime": [
+      {
+        "path": "skills/academico-escrita/references/gates-escrita-v1.json",
+        "version": "1.0.2"
+      },
+      {
+        "path": "skills/academico-escrita/references/gates-escrita-v2.json",
+        "version": "2.0.0"
+      },
+      {
+        "path": "skills/academico-escrita/references/gates-escrita-v2.1.json",
+        "version": "2.1.0"
+      },
+      {
+        "path": "skills/academico-escrita/references/gates-escrita-v2.2.json",
+        "version": "2.2.0"
+      },
+      {
+        "path": "skills/academico-escrita/references/gates-escrita-v2.3.json",
+        "version": "2.3.0"
+      }
+    ],
+    "hash_rule": "O ruleset operacional registra o SHA-256 de prosa-academica.md e dos rulesets históricos; editar qualquer deles exige nova versão do ruleset. O v2.3 permanece imutável como registro histórico."
+  },
+  "distribution_documentation": [
+    "LICENSE",
+    "README.md",
+    "MANUAL-DO-PESQUISADOR.md",
+    "TEMPLATE-METODOLOGIA-IA.md",
+    "CHANGELOG.md",
+    "docs/PROVENIENCIA.md",
+    "docs/EMPACOTAMENTO.md",
+    "docs/runtime-inventory.json"
+  ],
+  "synthetic_examples_and_assets": {
+    "role": "examples_for_review_and_local_demonstration_not_scientific_sources",
+    "files": [
+      "examples/abertura-ideia-ampla.md",
+      "examples/procedimento-de-ia.md",
+      "examples/abertura-pedido-pontual.md",
+      "examples/bibliography/protocol-crossref-openalex.json",
+      "examples/repository/escopo-sintetico.json",
+      "examples/repository/preparacao-e-retomada.md",
+      "examples/snowball/protocol-http-configuravel.json",
+      "examples/snowball/selecao-complementos.json",
+      "examples/corpus/corrupt.pdf",
+      "examples/corpus/generate_fixtures.py",
+      "examples/corpus/scanned-pt-en.pdf",
+      "examples/corpus/textual-pt-en.pdf",
+      "examples/integrated/run_demo.py",
+      "examples/corpus/consensus-exclusive-e-versao.md"
+    ],
+    "templates_directories_observed": [],
+    "assets_directories_observed": []
+  },
+  "runtime_environment": {
+    "python": {
+      "declared": ">=3.9",
+      "observed_for_development": "CPython 3.12.13",
+      "runtime_dependencies_declared": [],
+      "build_dependency": "setuptools>=61"
+    },
+    "system_clis_observed": [
+      {
+        "name": "git",
+        "path": "/usr/bin/git",
+        "version": "2.50.1 (Apple Git-155)",
+        "use": "preparação opcional do repositório local"
+      },
+      {
+        "name": "pdfinfo",
+        "path": "/opt/homebrew/bin/pdfinfo",
+        "version": "26.06.0",
+        "use": "verificação estrutural de PDF"
+      },
+      {
+        "name": "pdftotext",
+        "path": "/opt/homebrew/bin/pdftotext",
+        "version": "26.06.0",
+        "use": "extração de texto de PDF"
+      },
+      {
+        "name": "pdftoppm",
+        "path": "/opt/homebrew/bin/pdftoppm",
+        "version": "26.06.0",
+        "use": "renderização de páginas para rota OCR"
+      },
+      {
+        "name": "tesseract",
+        "path": "/opt/homebrew/bin/tesseract",
+        "version": "5.5.2",
+        "use": "OCR quando necessário"
+      }
+    ],
+    "conditional_host_capabilities_not_bundled": [
+      {
+        "name": "Zotero",
+        "status": "rediscover_at_execution",
+        "required_for_core_local_cli": false
+      },
+      {
+        "name": "Consensus",
+        "status": "rediscover_at_execution",
+        "required_for_core_local_cli": false
+      },
+      {
+        "name": "Data Analytics skills",
+        "status": "host_capability",
+        "required_for_core_local_cli": false
+      }
+    ],
+    "development_only_not_runtime": [
+      "pytest",
+      "mypy",
+      "PyYAML",
+      "validadores de skills"
+    ]
+  },
+  "excluded_from_distribution": {
+    "prefixes": [
+      ".git/",
+      ".scratch/",
+      ".venv/",
+      ".pytest_cache/",
+      ".mypy_cache/",
+      "docs/evidence/",
+      "docs/baseline/",
+      "docs/research/",
+      "docs/superpowers/",
+      "tests/"
+    ],
+    "project_only_files": [
+      "AGENTS.md",
+      "PLANO-METODO-ESCRITA-IA.md",
+      "PESQUISA-BIBLIOGRAFICA-E-INTEGRACOES.md"
+    ],
+    "external_or_generated": [
+      "academic-research-lab/",
+      "estudos/",
+      "workspaces de usuário",
+      "bibliotecas Zotero",
+      "manuscritos e corpus pessoais",
+      "credenciais, cookies, tokens e caches"
+    ]
+  },
+  "final_reconciliation": {
+    "required": true,
+    "status": "isolated_build_verified",
+    "plugin_version": "2.1.0",
+    "skills": 12,
+    "hashes_record": "distribution-receipt.json gerado por destino",
+    "scope": "Conferência de composição e hashes locais; instalação verificada separadamente por host.",
+    "listed_files": {
+      "codex": 118,
+      "claude": 117,
+      "antigravity": 115
+    }
+  },
+  "observed_worktree_state": "model_route_1_2_0_before_commit",
+  "reconciliation_record": {
+    "reconciled_on": "2026-09-13",
+    "listed_files": 77,
+    "skills": 10,
+    "newly_accounted_in_this_reconciliation": [
+      "MANUAL-DO-PESQUISADOR.md",
+      "skills/academico-projeto/references/percurso-integrado.md",
+      "examples/corpus/consensus-exclusive-e-versao.md"
+    ],
+    "already_accounted_integrated_example": "examples/integrated/run_demo.py",
+    "claim_limit": "Conjunto congelado com hashes e cópia isolada conferidos pelo principal. Operação de serviços externos e compatibilidade com outros hosts não são certificadas."
+  },
+  "amendment_record": {
+    "amended_on": "2026-09-16",
+    "listed_files": 80,
+    "newly_accounted": [
+      "skills/academico-escrita/references/gates-escrita-v2.json",
+      "skills/academico-escrita/references/gates-escrita-v2.1.json",
+      "skills/academico-escrita/references/prosa-academica.md"
+    ],
+    "hashes_status": "reconciled_in_release_1_0_0",
+    "claim_limit": "Aditamento documental sem nova cópia isolada nem novo registro de hashes."
+  },
+  "second_amendment_record": {
+    "amended_on": "2026-09-16",
+    "listed_files": 84,
+    "reason": "Consolidação da skill de fichamento simples do plugin academic-research em academico-fichamento, como fichamento principal de reconstrução do texto do autor.",
+    "newly_accounted": [
+      "academic_research/fichamento.py",
+      "skills/academico-fichamento/references/arquivo-e-gates.md",
+      "skills/academico-fichamento/references/cabecalho.exemplo.json",
+      "skills/academico-fichamento/references/exemplo.md"
+    ],
+    "modified_distributable_files": [
+      "academic_research/__main__.py",
+      "academic_research/sources.py",
+      "academic_research/writing.py",
+      "skills/academico-fichamento/SKILL.md",
+      "skills/academico-fichamento/agents/openai.yaml",
+      "skills/academico-fichamento/references/fontes-e-cli.md",
+      "skills/academico-argumento/SKILL.md",
+      "skills/academico-argumento/references/mapa-e-cli.md",
+      "skills/academico-escrita/SKILL.md",
+      "skills/academico-escrita/references/escrita-e-cli.md",
+      "skills/academico-projeto/SKILL.md",
+      "skills/academico-projeto/references/percurso-integrado.md",
+      "README.md",
+      "MANUAL-DO-PESQUISADOR.md",
+      "docs/EMPACOTAMENTO.md",
+      "docs/PROVENIENCIA.md",
+      "docs/runtime-inventory.json"
+    ],
+    "not_accounted_present_in_copy": [
+      "academic_research/abnt_docx.py",
+      "skills/academico-formatacao-abnt/"
+    ],
+    "hashes_status": "reconciled_in_release_1_0_0",
+    "claim_limit": "Aditamento sem nova cópia isolada nem novo registro de hashes. O congelamento de 13/09/2026 fica no repositório-fonte, fora desta cópia; nenhum hash congelado foi editado."
+  },
+  "abnt_formatting_rules": {
+    "operational_ruleset": "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
+    "operational_ruleset_version": "3.0.0",
+    "profiles": [
+      "enfam-rejub",
+      "enfam-coletanea",
+      "enfam-dissertacao"
+    ],
+    "hash_rule": "O ruleset registra o SHA-256 de cada documento ENFAM, do modelo de dissertação e de cada NBR remetida lidos no acervo do pesquisador; os documentos não integram o pacote."
+  },
+  "third_amendment_record": {
+    "amended_on": "2026-09-16",
+    "listed_files": 91,
+    "skills": 11,
+    "reason": "Inventário da skill academico-formatacao-abnt e do módulo abnt_docx.py. O ruleset passou a 3.0.0 no mesmo dia: padrão único ENFAM, perfis enfam-rejub, enfam-coletanea e enfam-dissertacao, NBR aplicadas pela remissão dos documentos ENFAM.",
+    "newly_accounted": [
+      "academic_research/abnt_docx.py",
+      "skills/academico-formatacao-abnt/SKILL.md",
+      "skills/academico-formatacao-abnt/agents/openai.yaml",
+      "skills/academico-formatacao-abnt/references/conferencia-docx-e-cli.md",
+      "skills/academico-formatacao-abnt/references/normas-e-regras.md",
+      "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
+      "skills/academico-formatacao-abnt/references/roteiro-leitura-manual.md"
+    ],
+    "modified_distributable_files": [
+      "README.md",
+      "MANUAL-DO-PESQUISADOR.md",
+      "docs/EMPACOTAMENTO.md",
+      "docs/PROVENIENCIA.md",
+      "docs/runtime-inventory.json"
+    ],
+    "hashes_status": "reconciled_in_release_1_0_0",
+    "claim_limit": "Aditamento sem nova cópia isolada nem novo registro de hashes; nenhum hash congelado foi editado."
+  },
+  "release_1_0_0_record": {
+    "released_on": "2026-09-16",
+    "listed_files": 96,
+    "skills": 11,
+    "reason": "Fechamento da versão 1.0.0: integra à linha principal a régua de prosa e os gates v2 e v2.1, o fichamento consolidado, a exigência de texto integral comprovado, a formatação ENFAM, a seleção do pesquisador no corpus, a rota browser do Google Scholar e a política de modelos por estudo, e acrescenta ESTADO.md e CHANGELOG.md ao repositório do artigo.",
+    "newly_accounted": [
+      ".claude-plugin/plugin.json",
+      ".cursor-plugin/plugin.json",
+      "academic_research/model_policy.py",
+      "CHANGELOG.md",
+      "TEMPLATE-METODOLOGIA-IA.md"
+    ],
+    "newly_accounted_note": "Os manifestos de Claude Code e Cursor e o template já integravam a instalação 0.1.0 (installed-bundles.json) sem constar do inventário; model_policy.py entrou na linha principal em 16/09/2026.",
+    "hashes_status": "reconciled",
+    "hashes_record": "histórico do Git (registro da 1.0.0 retirado do repositório em 12/2026)",
+    "claim_limit": "Hashes, presença, exclusões, análise de JSON/YAML, links relativos das skills e execução do wrapper numa cópia isolada. Não certifica comportamento científico, conexão com serviços ou compatibilidade com outro host."
+  }
+}

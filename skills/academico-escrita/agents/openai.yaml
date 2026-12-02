@@ -1,0 +1,4 @@
+interface:
+  display_name: "Escrita acadêmica"
+  short_description: "Redige, edita e traduz unidades do artigo"
+  default_prompt: "Use $academico-escrita para redigir esta unidade argumentativa com fontes e limites preservados."

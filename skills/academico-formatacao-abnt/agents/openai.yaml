@@ -1,0 +1,4 @@
+interface:
+  display_name: "Formatação ENFAM"
+  short_description: "Gera e confere o .docx no padrão ENFAM"
+  default_prompt: "Use $academico-formatacao-abnt para formatar a versão ativa em .docx no perfil ENFAM do trabalho e conduzir a conferência final."

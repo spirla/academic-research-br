@@ -1,0 +1,11 @@
+# Levantamento de acesso a bases científicas — 13/09/2026
+
+Pedido novo do pesquisador: pesquisa nas bases indicadas por cada estudo, geral e independente de disciplina; localizar literatura pertinente e influente, obter prioritários, realizar snowball e só depois contrastar/complementar com Consensus. Google Scholar, Web of Science e HeinOnline foram exemplos expressos, não lista fixa do produto. HeinOnline confirmado. Acessos institucionais estão sendo providenciados.
+
+Objeto deste levantamento: capacidades técnicas e canais de acesso; não reabrir a comparação metodológica de todos os pacotes. Inclusão: documentação do provedor, catálogos oficiais e repositórios dos mantenedores. Parada: identificar rotas e limites dos exemplos indicados, opções gerais e disciplinares, candidatos verificáveis e o contrato geral que dispensa hardcoding. Não instalar nem executar código de terceiros nesta inspeção.
+
+Consultas executadas em 13/09: Web of Science API Starter/Expanded e MCP; Scholar automated/bulk; GitHub MCP Google Scholar/WoS/HeinOnline; HeinOnline API/Model Context Protocol/search export; Claude connectors Scholar Gateway/Scite; IBICT Oasisbr/BDTD e SciELO busca. Páginas oficiais e READMEs foram abertas; resultados genéricos, Reddit, rankings promocionais e coincidências com a sigla molecular MCP não foram usados como prova de capacidade.
+
+Inspeção local: catálogo Claude oficial com 291 entradas, Exa encontrado; configuração Codex com Zotero e Data Analytics habilitados. Ferramentas acadêmicas Zotero/Consensus não expostas ao agente neste momento. Presença em configuração, cache, catálogo ou lista recomendada não demonstra conexão funcional. A lista de plugins disponíveis fornecida pelo aplicativo contém SciSpace e Sider Scholar como não instalados; nenhuma instalação foi solicitada nesta rodada. Não foram lidas credenciais nem consultadas bibliotecas pessoais.
+
+Metadados GitHub de 7 repositórios em repositories.json: SHA do commit observado, hash do README consultado, último push e licença reportada pela API. READMEs foram consultados como documentação, sem execução ou incorporação literal no plugin. Licença null significa não identificada pela API, não ausência demonstrada; nenhum código foi licenciado por inferência. Não é auditoria integral de implementação.

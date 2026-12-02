@@ -1,0 +1,4 @@
+interface:
+  display_name: "Projeto acadêmico"
+  short_description: "Abre e retoma estudos com escopo rastreável"
+  default_prompt: "Use $academico-projeto para abrir este estudo e delimitar a próxima entrega."

@@ -1,0 +1,76 @@
+{
+  "case": "synthetic_connector_error",
+  "question": "[CASO SINTÉTICO] Como a revisão acadêmica assistida por IA afeta a avaliação de argumentos?",
+  "review_design": "exploratory",
+  "strategies": [
+    {
+      "query_id": "falha-pt-1",
+      "query": "\"revisão acadêmica\" AND \"inteligência artificial\"",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T14:00:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "pt",
+      "publication_language_targets": ["pt"],
+      "synonyms": ["revisão acadêmica", "revisão científica"],
+      "technical_vocabulary": ["avaliação de argumentos"]
+    },
+    {
+      "query_id": "falha-en-1",
+      "query": "\"academic revision\" AND \"artificial intelligence\"",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T14:00:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "en",
+      "publication_language_targets": ["en"],
+      "synonyms": ["academic revision", "scholarly revision"],
+      "technical_vocabulary": ["argument evaluation"]
+    }
+  ],
+  "language_coverage": {
+    "pt": {
+      "status": "search_failed",
+      "query_ids": ["falha-pt-1"],
+      "note": "A tentativa sintética falhou antes de devolver candidatos."
+    },
+    "en": {
+      "status": "search_failed",
+      "query_ids": ["falha-en-1"],
+      "note": "A tentativa sintética falhou antes de devolver candidatos."
+    }
+  },
+  "connector": {
+    "name": "Consensus",
+    "availability": "error",
+    "capability_observation": {
+      "observed_at": "2026-09-13T13:59:00+00:00",
+      "method": "synthetic_host_tool_inventory",
+      "tools": [
+        {
+          "name": "synthetic.consensus.search",
+          "parameters": ["query", "filters"]
+        }
+      ]
+    },
+    "execution": {
+      "mode": "controlled_simulation",
+      "tool": null,
+      "parameters": {},
+      "observed_at": "2026-09-13T14:00:00+00:00"
+    },
+    "coverage_limits": [
+      "Falha sintética antes de resultados; nenhuma cobertura foi observada."
+    ],
+    "error": "[ERRO SINTÉTICO] O conector interrompeu a operação controlada."
+  },
+  "candidates": [],
+  "selection": [],
+  "protocol_changes": [],
+  "reference_chaining": {
+    "status": "not_performed",
+    "tool": null,
+    "note": "Encadeamento não realizado após a falha sintética."
+  },
+  "notes": [
+    "Caso sintético de falha; não comprova disponibilidade nem erro do serviço real."
+  ]
+}

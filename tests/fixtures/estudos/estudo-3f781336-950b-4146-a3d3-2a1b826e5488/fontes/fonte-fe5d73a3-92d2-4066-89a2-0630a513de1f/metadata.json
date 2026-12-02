@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "source_id": "fonte-fe5d73a3-92d2-4066-89a2-0630a513de1f",
+  "work_id": "caso-sintetico-revisao-ia-resumo",
+  "title": "Caso sintético — resumo",
+  "language": "pt",
+  "format": "text",
+  "variant": {
+    "kind": "original",
+    "related_source_id": null
+  },
+  "input_filename": "resumo-sintetico.txt",
+  "stored_relative_path": "fontes/fonte-fe5d73a3-92d2-4066-89a2-0630a513de1f/original.txt",
+  "content_sha256": "2d43592780bf5bccda9c4dc93430ad3ac483533cb37357f36dcadbba5a6f7e93",
+  "access": {
+    "scope": "abstract",
+    "observed_at": "2026-09-13T12:03:07+00:00",
+    "read_bytes": 277,
+    "unicode_characters": 267,
+    "line_count": 7
+  },
+  "extraction": {
+    "status": "available",
+    "encoding": "utf-8",
+    "locator_scheme": "line",
+    "limitations": {
+      "ocr": "not_performed",
+      "tables": "structure_not_validated",
+      "pagination": "source_pages_unavailable; use stored line locators"
+    }
+  },
+  "notice": "Estrutura e identidade registradas; o JSON não certifica qualidade, apoio semântico, autoria, originalidade ou validade científica."
+}

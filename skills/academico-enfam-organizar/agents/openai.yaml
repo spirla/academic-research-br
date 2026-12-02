@@ -1,0 +1,4 @@
+interface:
+  display_name: "Material da ENFAM"
+  short_description: "Organiza o material das disciplinas por matéria"
+  default_prompt: "Use $academico-enfam-organizar para organizar o material das minhas disciplinas da ENFAM."

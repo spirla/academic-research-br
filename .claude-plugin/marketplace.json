@@ -1,0 +1,15 @@
+{
+  "name": "academic-research-br",
+  "owner": {
+    "name": "Academic Research BR"
+  },
+  "description": "Skills de pesquisa e escrita acadêmica em Direito, com fontes rastreáveis e autoria do pesquisador.",
+  "plugins": [
+    {
+      "name": "academic-research-br",
+      "source": "./",
+      "description": "Pesquisa e escrita acadêmica com participação contínua do pesquisador, bibliografia PT/EN e revisão adversarial.",
+      "version": "3.3.0"
+    }
+  ]
+}

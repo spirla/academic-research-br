@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "mode": "leve",
+  "status": "em_andamento",
+  "version": 1,
+  "idea": "CASO SINTÉTICO: examinar se estas fontes permitem afirmar que IA melhora toda revisão acadêmica.",
+  "events": [
+    {
+      "id": "evt-5082e5ca-c142-4765-8514-eb785cf5683c",
+      "kind": "human_input",
+      "actor": "pesquisador",
+      "origin": "observed",
+      "text": "CASO SINTÉTICO: examinar se estas fontes permitem afirmar que IA melhora toda revisão acadêmica.",
+      "observed_at": "2026-09-13T12:02:19+00:00"
+    }
+  ],
+  "derived_summary": {
+    "kind": "derived_summary",
+    "origin": "model_derived",
+    "source_event_id": null,
+    "notice": "Não substitui eventos observados nem declara decisões do pesquisador.",
+    "decisions": [],
+    "proposals": [],
+    "rival_hypotheses": [],
+    "open_questions": []
+  },
+  "tasks": [
+    {
+      "id": "delimitar-escopo",
+      "status": "em_andamento",
+      "delivery": "Registrar escopo inicial e a próxima pergunta pertinente.",
+      "dependencies": []
+    }
+  ]
+}

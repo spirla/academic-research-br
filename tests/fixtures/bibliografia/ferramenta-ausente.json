@@ -1,0 +1,71 @@
+{
+  "case": "synthetic_tool_unavailable",
+  "question": "[CASO SINTÉTICO] Como a revisão acadêmica assistida por IA afeta a avaliação de argumentos?",
+  "review_design": "exploratory",
+  "strategies": [
+    {
+      "query_id": "ausente-pt-1",
+      "query": "\"revisão acadêmica\" AND \"inteligência artificial\"",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T13:00:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "pt",
+      "publication_language_targets": ["pt"],
+      "synonyms": ["revisão acadêmica", "revisão científica"],
+      "technical_vocabulary": ["avaliação de argumentos"]
+    },
+    {
+      "query_id": "ausente-en-1",
+      "query": "\"academic revision\" AND \"artificial intelligence\"",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T13:00:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "en",
+      "publication_language_targets": ["en"],
+      "synonyms": ["academic revision", "scholarly revision"],
+      "technical_vocabulary": ["argument evaluation"]
+    }
+  ],
+  "language_coverage": {
+    "pt": {
+      "status": "not_executed",
+      "query_ids": ["ausente-pt-1"],
+      "note": "Nenhuma ferramenta Consensus apareceu no inventário sintético do host."
+    },
+    "en": {
+      "status": "not_executed",
+      "query_ids": ["ausente-en-1"],
+      "note": "Nenhuma ferramenta Consensus apareceu no inventário sintético do host."
+    }
+  },
+  "connector": {
+    "name": "Consensus",
+    "availability": "unavailable",
+    "capability_observation": {
+      "observed_at": "2026-09-13T13:00:00+00:00",
+      "method": "synthetic_host_tool_inventory",
+      "tools": []
+    },
+    "execution": {
+      "mode": "not_executed",
+      "tool": null,
+      "parameters": {},
+      "observed_at": null
+    },
+    "coverage_limits": [
+      "Inventário sintético sem ferramenta; não demonstra o estado de uma instalação real."
+    ],
+    "error": null
+  },
+  "candidates": [],
+  "selection": [],
+  "protocol_changes": [],
+  "reference_chaining": {
+    "status": "not_performed",
+    "tool": null,
+    "note": "Encadeamento não oferecido sem capacidade observada."
+  },
+  "notes": [
+    "Caso sintético de ferramenta ausente; nenhuma busca remota foi executada."
+  ]
+}

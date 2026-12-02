@@ -1,0 +1,7 @@
+*.pdf binary
+
+# Preservar bytes de prova: quebras Markdown de dois espaços e linhas de contexto do diff.
+docs/evidence/ticket-14/integrated-demo/article-repository/ESTUDO.md whitespace=-blank-at-eol
+docs/evidence/ticket-14/integrated-demo/revision/comparisons/000001-000002.diff whitespace=-blank-at-eol
+docs/evidence/ticket-14/article-root-fix/demo/ESTUDO.md whitespace=-blank-at-eol
+docs/evidence/ticket-14/article-root-fix/demo/revision/comparisons/000001-000002.diff whitespace=-blank-at-eol

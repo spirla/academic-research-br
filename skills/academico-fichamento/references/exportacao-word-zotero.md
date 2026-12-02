@@ -1,0 +1,5 @@
+# Exportação Word e Zotero
+
+`fichamento-docx` roda os gates e só monta o Word com todos verdes. Para um rascunho, `--ignorar-gates` gera o documento marcado como rascunho no título e no nome do arquivo. O Word segue a NBR 14724 e a NBR 10520: A4, margens de 3 cm à esquerda e no alto e de 2 cm à direita e embaixo, Arial 12, entrelinha 1,5, recuo de 1,25 cm; trecho com recuo de 4 cm, Arial 10, entrelinha simples, sem aspas; tradução logo abaixo do trecho, com o mesmo recuo e corpo, em itálico e sem aspas; título SÍNTESE antes dos parágrafos finais, sem as remissões. O cabeçalho institucional vem de `cabecalho.json` na pasta do arquivo ou de `--cabecalho`, no modelo de [cabeçalho](cabecalho.exemplo.json).
+
+Quando o pesquisador solicitar e houver ferramenta observada, cada trecho pode virar grifo no Zotero com comentário anexado. Não depender de skill ausente nem inventar execução; sem capacidade, conservar Markdown e localizadores e declarar a exportação não realizada. O grifo marca só o original; a tradução não entra no grifo. O trecho contíguo e literal é o que torna o grifo possível. Nunca grife trecho que não passou no gate.

@@ -1,0 +1,225 @@
+{
+  "case": "synthetic_controlled_response",
+  "question": "[CASO SINTÉTICO] Como a revisão acadêmica assistida por IA afeta a avaliação de argumentos?",
+  "review_design": "systematic",
+  "strategies": [
+    {
+      "query_id": "consulta-pt-1",
+      "query": "(\"revisão acadêmica\" OR \"revisão de texto científico\") AND (\"inteligência artificial\" OR \"IA generativa\")",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T12:00:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "pt",
+      "publication_language_targets": ["pt"],
+      "synonyms": ["revisão acadêmica", "revisão de texto científico"],
+      "technical_vocabulary": ["avaliação de argumentos"]
+    },
+    {
+      "query_id": "consulta-en-1",
+      "query": "(\"academic revision\" OR \"scientific writing revision\") AND (\"artificial intelligence\" OR \"generative AI\")",
+      "database": "Consensus",
+      "searched_at": "2026-09-13T12:05:00+00:00",
+      "filters": {"document_type": "article"},
+      "query_language": "en",
+      "publication_language_targets": ["en"],
+      "synonyms": ["academic revision", "scientific writing revision"],
+      "technical_vocabulary": ["argument evaluation"]
+    }
+  ],
+  "language_coverage": {
+    "pt": {
+      "status": "results_found",
+      "query_ids": ["consulta-pt-1"],
+      "note": "Resposta controlada contém candidato sintético originalmente publicado em português."
+    },
+    "en": {
+      "status": "results_found",
+      "query_ids": ["consulta-en-1"],
+      "note": "Resposta controlada contém candidatos sintéticos originalmente publicados em inglês."
+    }
+  },
+  "connector": {
+    "name": "Consensus",
+    "availability": "not_checked",
+    "capability_observation": {
+      "observed_at": null,
+      "method": null,
+      "tools": []
+    },
+    "execution": {
+      "mode": "controlled_simulation",
+      "tool": null,
+      "parameters": {},
+      "observed_at": "2026-09-13T12:06:00+00:00"
+    },
+    "coverage_limits": [
+      "Dados inteiramente sintéticos; não descrevem a cobertura comercial nem a disponibilidade do Consensus."
+    ],
+    "error": null
+  },
+  "candidates": [
+    {
+      "candidate_id": "cand-pt-original",
+      "study_key": "obra-sintetica-pt",
+      "version_key": "obra-sintetica-pt-publicada",
+      "representation": "original_record",
+      "title": "[CASO SINTÉTICO] Revisão de argumentos acadêmicos com assistência computacional",
+      "publication_language": "pt",
+      "publication_year": 2022,
+      "identifiers": {},
+      "consulted_material": "abstract",
+      "discoveries": [
+        {
+          "query_id": "consulta-pt-1",
+          "origin": "controlled_simulation",
+          "retrieved_at": "2026-09-13T12:02:00+00:00",
+          "locator": "synthetic://ticket-04/obra-pt"
+        }
+      ],
+      "citation_metric": {
+        "count": 18,
+        "source": "fonte-metrica-sintetica",
+        "observed_at": "2026-09-13T12:02:00+00:00"
+      }
+    },
+    {
+      "candidate_id": "cand-en-recente",
+      "study_key": "obra-sintetica-en-recente",
+      "version_key": "obra-sintetica-en-recente-preprint",
+      "representation": "original_record",
+      "title": "[SYNTHETIC CASE] Generative AI and scholarly argument revision",
+      "publication_language": "en",
+      "publication_year": 2026,
+      "identifiers": {},
+      "consulted_material": "metadata",
+      "discoveries": [
+        {
+          "query_id": "consulta-en-1",
+          "origin": "controlled_simulation",
+          "retrieved_at": "2026-09-13T12:07:00+00:00",
+          "locator": "synthetic://ticket-04/work-en-recent"
+        }
+      ],
+      "citation_metric": null
+    },
+    {
+      "candidate_id": "cand-en-central-a",
+      "study_key": "obra-sintetica-en-central",
+      "version_key": "obra-sintetica-en-central-publicada",
+      "representation": "original_record",
+      "title": "[SYNTHETIC CASE] Human judgment in AI-assisted academic revision",
+      "publication_language": "en",
+      "publication_year": 2021,
+      "identifiers": {},
+      "consulted_material": "snippet",
+      "discoveries": [
+        {
+          "query_id": "consulta-en-1",
+          "origin": "controlled_simulation",
+          "retrieved_at": "2026-09-13T12:08:00+00:00",
+          "locator": "synthetic://ticket-04/work-en-central-a"
+        }
+      ],
+      "citation_metric": null
+    },
+    {
+      "candidate_id": "cand-en-central-duplicata",
+      "study_key": "obra-sintetica-en-central",
+      "version_key": "obra-sintetica-en-central-publicada",
+      "representation": "original_record",
+      "title": "[SYNTHETIC CASE] Human judgment in AI-assisted academic revision",
+      "publication_language": "en",
+      "publication_year": 2021,
+      "identifiers": {},
+      "consulted_material": "abstract",
+      "discoveries": [
+        {
+          "query_id": "consulta-pt-1",
+          "origin": "controlled_simulation",
+          "retrieved_at": "2026-09-13T12:09:00+00:00",
+          "locator": "synthetic://ticket-04/work-en-central-b"
+        }
+      ],
+      "citation_metric": null
+    },
+    {
+      "candidate_id": "cand-en-contraponto",
+      "study_key": "obra-sintetica-en-contraponto",
+      "version_key": "obra-sintetica-en-contraponto-publicada",
+      "representation": "original_record",
+      "title": "[SYNTHETIC CASE] Limits of automated feedback on scholarly reasoning",
+      "publication_language": "en",
+      "publication_year": 2024,
+      "identifiers": {},
+      "consulted_material": "abstract",
+      "discoveries": [
+        {
+          "query_id": "consulta-en-1",
+          "origin": "controlled_simulation",
+          "retrieved_at": "2026-09-13T12:10:00+00:00",
+          "locator": "synthetic://ticket-04/work-en-counterpoint"
+        }
+      ],
+      "citation_metric": null
+    }
+  ],
+  "selection": [
+    {
+      "study_key": "obra-sintetica-pt",
+      "eligibility": "eligible",
+      "exclusion_reason": null,
+      "priority": "complementary",
+      "roles": ["context"],
+      "access": "available",
+      "reasons": [
+        {"dimension": "relevance", "statement": "Trata diretamente do objeto no contexto lusófono sintético."},
+        {"dimension": "contextual_influence", "statement": "Ajuda a examinar se o vocabulário do problema muda entre idiomas."}
+      ]
+    },
+    {
+      "study_key": "obra-sintetica-en-recente",
+      "eligibility": "eligible",
+      "exclusion_reason": null,
+      "priority": "update",
+      "roles": ["update"],
+      "access": "available",
+      "reasons": [
+        {"dimension": "currency", "statement": "É uma atualização sintética recente; a métrica de citações permanece desconhecida."},
+        {"dimension": "relevance", "statement": "Examina revisão de argumento, não apenas fluência."}
+      ]
+    },
+    {
+      "study_key": "obra-sintetica-en-central",
+      "eligibility": "eligible",
+      "exclusion_reason": null,
+      "priority": "core",
+      "roles": ["core", "methodological"],
+      "access": "inaccessible",
+      "reasons": [
+        {"dimension": "conceptual_importance", "statement": "Define a distinção sintética central entre auxílio textual e julgamento humano."},
+        {"dimension": "provisional_quality", "statement": "O resumo relata desenho pertinente, ainda pendente de conferência no texto integral."}
+      ]
+    },
+    {
+      "study_key": "obra-sintetica-en-contraponto",
+      "eligibility": "eligible",
+      "exclusion_reason": null,
+      "priority": "counterpoint",
+      "roles": ["counterpoint"],
+      "access": "available",
+      "reasons": [
+        {"dimension": "counterpoint", "statement": "Apresenta resultado sintético contrário à hipótese de melhora do raciocínio."},
+        {"dimension": "relevance", "statement": "Testa diretamente uma explicação rival."}
+      ]
+    }
+  ],
+  "protocol_changes": [],
+  "reference_chaining": {
+    "status": "not_performed",
+    "tool": null,
+    "note": "A simulação não demonstra capacidade de encadeamento no host."
+  },
+  "notes": [
+    "Todos os títulos, métricas e localizadores deste fixture são sintéticos e não representam publicações reais."
+  ]
+}

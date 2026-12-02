@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debate acadêmico"
+  short_description: "Confronta posições, fontes e melhores respostas"
+  default_prompt: "Use $academico-debate para confrontar estas posições sem fabricar consenso."

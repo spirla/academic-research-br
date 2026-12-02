@@ -1,0 +1,1073 @@
+{
+  "schema_version": 1,
+  "ruleset_id": "academico-gates-escrita",
+  "ruleset_version": "2.4.0",
+  "exported_at": "2026-11-12",
+  "classification_dimensions": [
+    "purpose",
+    "classification",
+    "scope",
+    "languages",
+    "severity",
+    "stages",
+    "verification",
+    "protected_contexts",
+    "exceptions",
+    "rationale",
+    "problematic_example",
+    "legitimate_counterexample"
+  ],
+  "source_documents": [
+    {
+      "source_id": "vault-cliches-pt-br",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/cliches-ia-pt-br-evitar.md",
+      "sha256_at_import": "aa9c9b8de49ae5babe6f1fa1820e5bb3d58ae3527b9850b2774ba4c9b4367e20",
+      "content_state": "refined_guide_applied_to_vault_on_2026-09-13; historical_base=vault-cliches-pt-br-base-2026-09-13"
+    },
+    {
+      "source_id": "vault-cliches-pt-br-base-2026-09-13",
+      "role": "historical_base",
+      "logical_path": "02 - Magistratura/cliches-ia-pt-br-evitar.md",
+      "sha256_at_import": "6704d65d08f7771c01bd370dadc9f6752ab000fbfbf239f0b1b86e6ad5dedf7a",
+      "content_state": "base_read_before_authorized_refinement; superseded_by=vault-cliches-pt-br"
+    },
+    {
+      "source_id": "vault-voz-juridica",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/voz-juridica.md",
+      "sha256_at_import": "e8a8cbcab9403917ebe0ac0a2854c02a9481c7de6616b786a86189ffc0dfea20",
+      "content_state": "refined_guide_applied_to_vault_on_2026-09-13; historical_base=vault-voz-juridica-base-2026-09-13"
+    },
+    {
+      "source_id": "vault-voz-juridica-base-2026-09-13",
+      "role": "historical_base",
+      "logical_path": "02 - Magistratura/voz-juridica.md",
+      "sha256_at_import": "6dad9007cbe1dfdd3618cd4083902c4cb4133adf2f99091619457669e9655683",
+      "content_state": "base_read_before_authorized_refinement; superseded_by=vault-voz-juridica"
+    },
+    {
+      "source_id": "vault-preferencias",
+      "role": "read_only_preference",
+      "logical_path": "99 - Sistema/perfil/preferencias.md",
+      "sha256_at_import": "d4a6e857a47cd0f1b4f00a782fb6f9c9ec0f3db575f65ad72defce6e7a1022b5",
+      "content_state": "read_only_reference"
+    },
+    {
+      "source_id": "vault-estilo-apostilas",
+      "role": "read_only_domain_reference",
+      "logical_path": "03 - Cartórios/apostilas/estilo.md",
+      "sha256_at_import": "9efcc2eaf318a954ded988e3f4e74e902150cd30e4716a00f98537736c920abb",
+      "content_state": "read_only_reference"
+    },
+    {
+      "source_id": "ticket-09-caso-causalidade",
+      "role": "existing_example",
+      "logical_path": "docs/evidence/ticket-09/behavior-independent/assessment.md",
+      "sha256_at_import": "a674427b7e64a13fa5c27c89bb47b4e57c3b0e76f9eb2e52fadb57b9b6f56a15",
+      "content_state": "evidence_preserved_without_retroactive_edit"
+    },
+    {
+      "source_id": "gabinete-prosa-skill",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/plugin-gabinete/skills/gabinete-escrever-prosa/SKILL.md",
+      "sha256_at_import": "3f1a86d832e5a62a8818581e02e8f948ea83c77f7ab692d60dd4e8b77cf1512a",
+      "content_state": "read_only_reference_2026-09-16; prosa jurídica afirmativa adaptada ao artigo acadêmico"
+    },
+    {
+      "source_id": "gabinete-prosa-argumento",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/plugin-gabinete/skills/gabinete-escrever-prosa/referencias/argumento.md",
+      "sha256_at_import": "a80116c8d24c5a2b2bd08871f722a152a9aa5fd323ff2b705bc72025ccd10d98",
+      "content_state": "read_only_reference_2026-09-16; argumento lateral, contraste de correção e enfrentamento"
+    },
+    {
+      "source_id": "gabinete-prosa-frase",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/plugin-gabinete/skills/gabinete-escrever-prosa/referencias/frase.md",
+      "sha256_at_import": "73131660676809473cfb9ad8ceaf7c84ad3183d48f9e7a5957eea8620fc47e1b",
+      "content_state": "read_only_reference_2026-09-16; metadiscurso (C8), frase de método (C4), jargão (C7), período longo (B3), enumeração ambígua (B8), cadeias (B9) e cacoete (C6)"
+    },
+    {
+      "source_id": "gabinete-prosa-cliches",
+      "role": "curated_guide",
+      "logical_path": "02 - Magistratura/plugin-gabinete/skills/gabinete-escrever-prosa/referencias/cliches.md",
+      "sha256_at_import": "510ddec4c67c9a28a4456bf4678195bc133a309c68a028be1269350b72c5cfba",
+      "content_state": "read_only_reference_2026-09-16; sucessor do guia do vault, que virou ponteiro em 15/09/2026"
+    },
+    {
+      "source_id": "vault-cliches-pt-br-ponteiro-2026-09-15",
+      "role": "historical_base",
+      "logical_path": "02 - Magistratura/cliches-ia-pt-br-evitar.md",
+      "sha256_at_import": "38f136c22affb1dda3bed8f9d1ec71046e55dfccccda48efa3d84390754a63ef",
+      "content_state": "pointer_since_2026-09-15; superseded_by=gabinete-prosa-cliches"
+    },
+    {
+      "source_id": "academico-prosa-academica",
+      "role": "plugin_reference",
+      "logical_path": "skills/academico-escrita/references/prosa-academica.md",
+      "sha256_at_import": "7ce04e60499bf3134f7727ac3da2f443a76332bbf061c3312651b7211d237b66",
+      "content_state": "regra do gênero acadêmico; regras gerais de prosa a cargo da skill humanizer, acionada pela fase final de prosa (references/fase-final-de-prosa.md)"
+    },
+    {
+      "source_id": "gates-escrita-1.0.2",
+      "role": "superseded_ruleset",
+      "logical_path": "skills/academico-escrita/references/gates-escrita-v1.json",
+      "sha256_at_import": "5947244d5c9436e0da6ffb9f0f2227c8f77d4012ae0d37c427ba319f2ca7d15e",
+      "content_state": "published_1.0.2_preserved_without_edit; superseded_by=2.0.0"
+    },
+    {
+      "source_id": "gates-escrita-2.0.0",
+      "role": "superseded_ruleset",
+      "logical_path": "skills/academico-escrita/references/gates-escrita-v2.json",
+      "sha256_at_import": "8fb34ff64bd83b502b490d454a450542d29af1f855287213e5d67b8cb6db9842",
+      "content_state": "published_2.0.0_preserved_without_edit; superseded_by=2.1.0"
+    },
+    {
+      "source_id": "gates-escrita-2.1.0",
+      "role": "superseded_ruleset",
+      "logical_path": "skills/academico-escrita/references/gates-escrita-v2.1.json",
+      "sha256_at_import": "a3e9ecb28d8c6892c13192116b105061e65f361bc280d0192729edc6047033a4",
+      "content_state": "published_2.1.0_preserved_without_edit; superseded_by=2.2.0"
+    },
+    {
+      "source_id": "gates-escrita-2.2.0",
+      "role": "superseded_ruleset",
+      "logical_path": "skills/academico-escrita/references/gates-escrita-v2.2.json",
+      "sha256_at_import": "dcdf41bc8cb2fda3bed168183cd267f05b60f54bc9603e39d67fc6676b9ee01b",
+      "content_state": "published_2.2.0_preserved_without_edit; superseded_by=2.3.0"
+    },
+    {
+      "source_id": "gates-escrita-2.3.0",
+      "role": "superseded_ruleset",
+      "logical_path": "skills/academico-escrita/references/gates-escrita-v2.3.json",
+      "sha256_at_import": "deb3b0cb7b57dfd7c1e2550f67415a1ca8b1f34bad9ee15a45dc84c0c10c923c",
+      "content_state": "published_2.3.0_preserved_without_edit; superseded_by=2.4.0"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "VETO-PT-CRUCIAL",
+      "purpose": "Preservar veto lexical expresso do pesquisador.",
+      "classification": "explicit_veto",
+      "scope": "Prosa própria produzida ou editada para o pesquisador.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "mechanical",
+        "matcher": "word",
+        "value": "crucial"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [],
+      "rationale": "Veto pessoal absoluto, não alegação científica nem indício de autoria.",
+      "problematic_example": "Este resultado é crucial para a tese.",
+      "legitimate_counterexample": "A fonte intitulada ‘Crucial Conversations’ conserva o título e sinaliza o conflito.",
+      "provenance": [
+        "vault-preferencias",
+        "vault-cliches-pt-br"
+      ]
+    },
+    {
+      "rule_id": "VETO-PT-EM-CONCLUSAO",
+      "purpose": "Preservar veto lexical expresso do pesquisador.",
+      "classification": "explicit_veto",
+      "scope": "Prosa própria produzida ou editada para o pesquisador.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "mechanical",
+        "matcher": "phrase",
+        "value": "em conclusão"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [],
+      "rationale": "Veto pessoal absoluto; a conclusão deve afirmar a ideia sem rótulo.",
+      "problematic_example": "Em conclusão, os dados confirmam a hipótese.",
+      "legitimate_counterexample": "A citação ‘em conclusão’ permanece literal e recebe sinalização.",
+      "provenance": [
+        "vault-preferencias",
+        "vault-cliches-pt-br"
+      ]
+    },
+    {
+      "rule_id": "VETO-PT-EM-SINTESE",
+      "purpose": "Preservar veto lexical expresso do pesquisador.",
+      "classification": "explicit_veto",
+      "scope": "Prosa própria produzida ou editada para o pesquisador.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "mechanical",
+        "matcher": "phrase",
+        "value": "em síntese"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [],
+      "rationale": "Veto pessoal absoluto; não admite flexibilização inferida pelo sistema.",
+      "problematic_example": "Em síntese, a regra incide.",
+      "legitimate_counterexample": "O título citado ‘Em síntese’ permanece intacto e o conflito é registrado.",
+      "provenance": [
+        "vault-preferencias",
+        "vault-cliches-pt-br"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-ENFASE-VAZIA",
+      "purpose": "Localizar candidatos a ênfase sem conteúdo para exame contextual.",
+      "classification": "contextual_alert",
+      "scope": "Prosa acadêmica em português, sem importar a dose própria das apostilas.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "multifacetado",
+          "vital",
+          "imperativo",
+          "decisivo",
+          "fundamental",
+          "essencial",
+          "robusto",
+          "abrangente",
+          "holístico",
+          "integral",
+          "completo",
+          "inovador",
+          "revolucionário",
+          "disruptivo",
+          "transformador",
+          "inestimável",
+          "rico",
+          "profundo",
+          "fascinante",
+          "poderoso"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Uso técnico ou substantivo demonstrado pelo contexto.",
+        "Notável, verdadeiro e genuíno ficam fora da lista por uso jurídico consolidado: notável saber jurídico, documento verdadeiro ou falso, assinatura genuína."
+      ],
+      "rationale": "A ocorrência isolada não prova defeito nem origem por IA; o contexto decide.",
+      "problematic_example": "A análise robusta oferece uma contribuição transformadora.",
+      "legitimate_counterexample": "Foram estimados erros-padrão robustos à heterocedasticidade.",
+      "provenance": [
+        "vault-cliches-pt-br",
+        "vault-estilo-apostilas",
+        "gabinete-prosa-cliches"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-CONTRASTE-VAZIO",
+      "purpose": "Localizar contraste retórico que pode repetir a mesma afirmação.",
+      "classification": "contextual_alert",
+      "scope": "Prosa acadêmica em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "pattern_candidate_then_semantic_judgment",
+        "matcher": "regex",
+        "value": "não (?:é|se trata) .{0,80}(?:mas|e sim|é)"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Negação, ressalva ou distinção jurídica que altera o alcance da proposição."
+      ],
+      "rationale": "O contraste é legítimo quando a oposição carrega informação; corte cego pode mudar o sentido.",
+      "problematic_example": "Não é apenas uma mudança formal, mas uma transformação profunda.",
+      "legitimate_counterexample": "Não há prescrição do fundo de direito, mas das prestações vencidas.",
+      "provenance": [
+        "vault-cliches-pt-br"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-REPETICAO-TECNICA",
+      "purpose": "Submeter repetição lexical a exame sem apagar terminologia necessária.",
+      "classification": "contextual_alert",
+      "scope": "Prosa acadêmica em qualquer idioma coberto, com decisão pela função do termo.",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "severity": "warn",
+      "stages": [
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "human_judgment",
+        "matcher": "reported_assessment"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Repetição funcional de termo técnico, conceito legal, variável ou nome próprio."
+      ],
+      "rationale": "Frequência identifica candidato; não decide sinonímia, precisão ou necessidade técnica.",
+      "problematic_example": "A análise analisa os dados e a análise demonstra a análise.",
+      "legitimate_counterexample": "Causalidade reaparece porque é o objeto técnico de cada proposição.",
+      "provenance": [
+        "vault-cliches-pt-br",
+        "vault-estilo-apostilas"
+      ]
+    },
+    {
+      "rule_id": "SENTIDO-CAUSALIDADE-INSUFICIENCIA",
+      "purpose": "Impedir que edição ou tradução converta insuficiência de evidência em impossibilidade causal.",
+      "classification": "semantic_safeguard",
+      "scope": "Comparação entre versões de unidade argumentativa.",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "severity": "human_choice",
+      "stages": [
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "comparison_candidate_then_semantic_judgment",
+        "matcher": "causal_scope_pairs",
+        "pairs": [
+          {
+            "source": "não permitem atribuir causalidade",
+            "candidate": "impede atribuí-la causalmente"
+          },
+          {
+            "source": "not sufficient to attribute causality",
+            "candidate": "rules out attributing"
+          }
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "A fonte realmente afirma impossibilidade, e esse alcance foi conferido e documentado."
+      ],
+      "rationale": "‘Não é suficiente para atribuir’ limita a inferência; ‘impede’ ou ‘rules out’ pode sugerir impossibilidade.",
+      "problematic_example": "A fonte sugere melhora, mas impede atribuí-la causalmente.",
+      "legitimate_counterexample": "Com estes dados, os relatos não são suficientes para atribuir causalidade ao uso da ferramenta.",
+      "provenance": [
+        "ticket-09-caso-causalidade"
+      ]
+    },
+    {
+      "rule_id": "PREFERENCIA-VOZ-ACADEMICA-SOBRIA",
+      "purpose": "Orientar clareza, precisão e sobriedade sem simular voz ainda não calibrada.",
+      "classification": "voice_preference",
+      "scope": "Prosa acadêmica; não impõe tom de sentença nem regras exclusivas das apostilas.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "preference",
+      "stages": [
+        "draft",
+        "edit",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "human_judgment",
+        "matcher": "reported_assessment"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Exigência do gênero, periódico, disciplina ou termo técnico aplicável."
+      ],
+      "rationale": "O perfil jurídico não contém amostras autorais; só a preferência geral é aproveitável na academia.",
+      "problematic_example": "A tapeçaria multifacetada revela uma jornada fascinante.",
+      "legitimate_counterexample": "O termo técnico permanece quando é necessário à precisão do argumento.",
+      "provenance": [
+        "vault-voz-juridica",
+        "vault-preferencias"
+      ]
+    },
+    {
+      "rule_id": "LIMITE-EN-SEM-TRADUCAO-MECANICA",
+      "purpose": "Registrar que vetos lexicais em português não geram proibições automáticas em inglês.",
+      "classification": "language_limit",
+      "scope": "Texto acadêmico em inglês e tradução para inglês.",
+      "languages": [
+        "en"
+      ],
+      "severity": "informational",
+      "stages": [
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "human_judgment",
+        "matcher": "language_specific_review"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [],
+      "rationale": "Equivalência lexical e efeito retórico variam entre idiomas; a lacuna em inglês permanece explícita.",
+      "problematic_example": "Banir ‘crucial’ em inglês apenas porque a forma coincide com o veto em português.",
+      "legitimate_counterexample": "Revisar a frase inglesa por sentido, registro e contexto próprios.",
+      "provenance": [
+        "vault-cliches-pt-br",
+        "ticket-09-caso-causalidade"
+      ]
+    },
+    {
+      "rule_id": "PROIBIDO-PT-METADISCURSO",
+      "purpose": "Localizar frase que fala do próprio texto em vez de afirmar a proposição do artigo.",
+      "classification": "prohibited_construction",
+      "scope": "Prosa própria do manuscrito acadêmico em português, inclusive resumo, introdução e conclusão.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block_if_confirmed",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "pattern_candidate_then_semantic_judgment",
+        "matcher": "regex",
+        "value": "(?<!\\w)(?:n|d)?(?:est[ea]s?|[oa]s? present[ea]s?)\\s+(?:artigos?|trabalhos?|ensaios?|capítulos?|seção|seções|subseção|subseções|tópicos?|introdução)(?!\\w)|(?<!\\w)(?:n|d)?[oa]s? present[ea]s?\\s+(?:textos?|partes?)(?!\\w)|(?<!\\w)(?:o|a)\\s+(?:artigo|trabalho|estudo|texto|ensaio)\\s+(?:está|é|foi|encontra-se|divide-se|organiza-se|estrutura-se)(?:\\s+(?:dividid|organizad|estruturad)[oa])?\\s+em(?!\\w)|(?<!\\w)(?:n?as?\\s+)?seç(?:ão|ões)\\s+\\d+(?:\\s*(?:,|a|e)\\s*\\d+)*\\s+(?:descreve|descrevem|examina|examinam|analisa|analisam|apresenta|apresentam|discute|discutem|trata|tratam|aborda|abordam|expõe|expõem|constrói|constroem|reúne|reúnem|conclui|concluem|investiga|investigam|mostra|mostram|demonstra|demonstram|propõe|propõem|retoma|retomam|sintetiza|sintetizam|detalha|detalham|explica|explicam|avalia|avaliam|compara|comparam|identifica|identificam|encerra|encerram|dedica-se|dedicam-se|volta-se|voltam-se|ocupa-se|ocupam-se)(?!\\w)|(?<!\\w)a seguir(?!\\w)|(?<!\\w)\\w+-se\\s+(?:mais\\s+)?(?:adiante|abaixo)(?!\\w)|(?<!\\w)veremos(?!\\w)|(?<!\\w)note-se(?!\\w)|(?<!\\w)impõe-se\\s+(?:registrar|ressaltar|destacar|reconhecer|observar|notar|lembrar|salientar|sublinhar|mencionar|esclarecer|examinar|analisar|verificar)(?!\\w)|(?<!\\w)pretende-se\\s+\\w+(?:ar|er|ir|or)(?!\\w)|(?<!\\w)como\\s+(?:já\\s+)?(?:se\\s+)?(?:verá|viu|vê|visto|disse|dito|expôs|exposto|demonstrou|demonstrado|mencionou|mencionado|referido|adiantado|afirmado|observado)(?!\\w)|(?<!\\w)(?:conforme|consoante) (?:já\\s+)?(?:exposto|dito|visto|demonstrado|mencionado|referido)(?!\\w)|(?<!\\w)(?:exposto|referido|mencionado|visto|dito|demonstrado) (?:acima|adiante|anteriormente)(?!\\w)|(?<!\\w)pel[oa]s\\s+(?:razões|motivos|fundamentos)\\s+(?:já\\s+)?(?:expost[oa]s|acima|apontad[oa]s|mencionad[oa]s|indicad[oa]s)(?!\\w)|(?<!\\w)(?:cabe|cumpre|convém|importa|resta)\\s+(?:agora\\s+|então\\s+|aqui\\s+|,\\s*)?(?:examinar|analisar|verificar|discutir|investigar|expor|apresentar|abordar|tratar)(?!\\w)|(?<!\\w)(?:passa-se|passo|passamos)\\s+a\\s+\\w+(?:ar|er|ir|or)(?!\\w)|(?<!\\w)(?:vale|cumpre|importa|convém|é importante|é preciso) (?:ressaltar|destacar|registrar|notar|observar|lembrar|salientar|sublinhar|mencionar)(?!\\w)|(?<!\\w)(?:o|um|como) objetivo (?:deste|desta|do presente|da presente)(?!\\w)|(?<!\\w)(?:n|d)?[oa]s? (?:próxim[oa]s?|seguintes?|anteriores?) seç(?:ão|ões)(?!\\w)|(?<!\\w)(?:n|d)?as? seç(?:ão|ões) (?:seguintes?|anteriores?)(?!\\w)|(?<!\\w)ao\\s+longo\\s+d(?:est)?[oe]\\s+(?:texto|artigo|trabalho|estudo)(?!\\w)|(?<!\\w)(?:retoma|recapitula)-se(?!\\w)"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Remissão que nomeia o objeto localizado, como tabela, figura, anexo ou dispositivo.",
+        "Parte metodológica, quando o destino exige: o problema entra como pergunta em uma frase e os objetivos como proposições sobre o objeto. O roteiro de seções continua vedado.",
+        "Palavra coincidente sem função metadiscursiva, como 'a seguir o precedente'."
+      ],
+      "rationale": "Proibição expressa do pesquisador em 16/09/2026; o candidato exige leitura e só bloqueia quando a avaliação o confirma.",
+      "problematic_example": "Este artigo pergunta se a confiança mútua basta. A seção 2 descreve o método, e as seções 4 a 7 examinam a jurisprudência.",
+      "legitimate_counterexample": "A Tabela 2 reúne as decisões por Estado-Membro.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "gabinete-prosa-cliches",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "PROIBIDO-PT-META-PESQUISA",
+      "purpose": "Localizar narração do percurso da pesquisa ou confissão de limite de leitura fora da seção de método.",
+      "classification": "prohibited_construction",
+      "scope": "Prosa própria do manuscrito acadêmico em português fora da seção de método e da declaração de uso de IA.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block_if_confirmed",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "pattern_candidate_then_semantic_judgment",
+        "matcher": "regex",
+        "value": "(?<!\\w)(?:com base|a partir|à luz)\\s+(?:n|d)os\\s+resumos(?!\\w)|(?<!\\w)(?:apenas|somente|só)\\s+(?:pel?o|n?o|d?o)s?\\s+resumos?(?!\\w)|(?<!\\w)(?:n|d)?(?:est[ea]|[oa] present[ea])\\s+(?:pesquisa|estudo|investigação|levantamento|revisão)(?!\\w)|(?<!\\w)não foi possível (?:acessar|obter|consultar|ler|localizar|verificar|examinar)(?!\\w)|(?<!\\w)até onde (?:foi possível|se pôde|se pode|pude|pudemos) (?:verificar|apurar|constatar|localizar)(?!\\w)|(?<!\\w)sem (?:a |qualquer )?pretensão de (?:exaustividade|esgotar)(?!\\w)|(?<!\\w)não se pretende (?:esgotar|exaurir)(?!\\w)|(?<!\\w)(?:a|nossa|esta) (?:busca|coleta|pesquisa bibliográfica|revisão de literatura) (?:não )?(?:localizou|encontrou|identificou|retornou)(?!\\w)|(?<!\\w)(?:n|d)?as fontes (?:consultadas|lidas)(?!\\w)|(?<!\\w)(?:leitura|análise) (?:realizada|feita|empreendida) até (?:aqui|o momento)(?!\\w)|(?<!\\w)leitura (?:parcial|dos resumos)(?!\\w)|(?<!\\w)(?:pesquisa|busca|levantamento)(?:\\s+[^\\s.;:!?]+){0,4}?\\s+não\\s+(?:localizou|encontrou)(?!\\w)|(?<!\\w)examinad[oa]s?\\s+(?:apenas\\s+|somente\\s+|só\\s+)?pel[oa]s?\\s+resumos?(?!\\w)|(?<!\\w)não\\s+(?:foi|é)\\s+exaustiv[oa]s?(?!\\w)|(?<!\\w)reconhece-se\\s+que(?!\\w)"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Seção de método, nota metodológica ou declaração de uso de IA em registro factual.",
+        "Objeto do artigo que seja outra pesquisa ou estudo, identificado por autoria."
+      ],
+      "rationale": "Proibição expressa do pesquisador em 16/09/2026. Afirmação dependente de leitura integral não entra enquanto a leitura não ocorrer, e resumo não sustenta citação nem afirmação atribuída.",
+      "problematic_example": "Com base nos resumos consultados, a literatura parece indicar que a confiança é presumida.",
+      "legitimate_counterexample": "Na seção de método, esta pesquisa examinou as decisões publicadas entre [ano] e [ano].",
+      "provenance": [
+        "gabinete-prosa-argumento",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "PROIBIDO-PT-DISCURSO-INTERNO",
+      "purpose": "Localizar vocabulário das instruções, registros e ferramentas que produziram o texto.",
+      "classification": "prohibited_construction",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block_if_confirmed",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "gate",
+          "gates",
+          "prompt",
+          "prompts",
+          "ticket",
+          "tickets",
+          "fixture",
+          "fixtures",
+          "workflow",
+          "workflows",
+          "skill",
+          "skills",
+          "subagente",
+          "subagentes",
+          "checklist",
+          "roteiro argumentativo",
+          "unidade argumentativa",
+          "unidades argumentativas",
+          "fichamento",
+          "fichamentos",
+          "registro canônico",
+          "o pesquisador"
+        ],
+        "patterns": [
+          "(?<!\\w)(?:o\\s+modelo(?:\\s+de\\s+linguagem)?|a\\s+(?-i:IA)|a\\s+inteligência\\s+artificial)\\s+(?:redigiu|redige|escreveu|escreve|gerou|gera|produziu|produz|sugeriu|sugere|propôs|propõe|revisou|revisa|resumiu|resume|traduziu|traduz|sintetizou|sintetiza|leu|lê|fichou|ficha)(?!\\w)"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Termo que é objeto do artigo, marcado como termo técnico protegido.",
+        "Seção de método ou declaração de uso de IA que nomeia ferramenta, modelo e versão.",
+        "Referência a pesquisador identificado por nome e obra."
+      ],
+      "rationale": "Proibição expressa do pesquisador em 16/09/2026, mantida sem exceção de uso genérico em 16/09/2026: o risco de a permissão vazar supera o benefício, e a prosa afirmativa dispensa esses termos.",
+      "problematic_example": "O fichamento confirma que o roteiro argumentativo sustenta a tese.",
+      "legitimate_counterexample": "O estudo examina como prompts padronizados alteram a fundamentação das decisões, com prompt marcado como termo técnico.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "PROIBIDO-PT-JARGAO-ENGENHARIA",
+      "purpose": "Localizar decalque de engenharia de software e de IA no lugar do termo acadêmico ou jurídico.",
+      "classification": "prohibited_construction",
+      "scope": "Prosa própria do manuscrito acadêmico em português fora de artigo cujo objeto seja a própria engenharia.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "block_if_confirmed",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "pipeline",
+          "pipelines",
+          "orquestrar",
+          "orquestração",
+          "orquestrado",
+          "orquestrada",
+          "framework",
+          "frameworks",
+          "baseline",
+          "granularidade",
+          "trade-off",
+          "trade-offs",
+          "input",
+          "inputs",
+          "output",
+          "outputs",
+          "stack",
+          "escalável",
+          "escaláveis",
+          "ecossistema",
+          "governa",
+          "governam",
+          "governar",
+          "governou",
+          "governaram",
+          "governado",
+          "governada",
+          "governados",
+          "governadas",
+          "governe",
+          "governem"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Termo técnico do objeto do artigo, marcado como protegido.",
+        "Governar no sentido político ou administrativo próprio, como governar o Estado."
+      ],
+      "rationale": "Decalque de registro técnico denuncia o processo de produção; o português tem rege, disciplina, coordena, quadro, grau de detalhe, tensão, entrada e resultado.",
+      "problematic_example": "O dispositivo que governa a matéria cria um framework de cooperação.",
+      "legitimate_counterexample": "O Regulamento disciplina o reconhecimento das decisões.",
+      "provenance": [
+        "gabinete-prosa-cliches",
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-CONECTOR-EMPOLADO",
+      "purpose": "Localizar conector empolado que mecaniza a progressão do argumento.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "outrossim",
+          "ademais",
+          "nesse diapasão",
+          "neste diapasão",
+          "destarte",
+          "por conseguinte",
+          "in casu",
+          "data venia",
+          "caso em tela",
+          "mister se faz",
+          "em última análise"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Registro exigido pelo gênero ou expressão em citação literal."
+      ],
+      "rationale": "O conector empolado costuma ocupar o lugar da ligação lógica; a leitura decide se há nexo real.",
+      "problematic_example": "Outrossim, nesse diapasão, a cooperação se fortalece.",
+      "legitimate_counterexample": "Além disso, o Regulamento fixa prazo para a resposta.",
+      "provenance": [
+        "gabinete-prosa-cliches",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-MOLDURA-MARKETING",
+      "purpose": "Localizar verbo ou moldura de marketing no lugar do verbo concreto.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "mergulhar fundo",
+          "mergulha fundo",
+          "mergulham fundo",
+          "aprofundar-se em",
+          "desvendar",
+          "desvenda",
+          "explorar os meandros",
+          "navegar pelo",
+          "navegar pela",
+          "destravar o potencial",
+          "desbloquear o potencial",
+          "alavancar",
+          "alavanca",
+          "impulsionar",
+          "impulsiona",
+          "no mundo de hoje",
+          "no cenário atual",
+          "na era digital",
+          "hoje em dia",
+          "embarcar na jornada"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Uso literal ou delimitação temporal relevante, como na era digital quando o período é o objeto."
+      ],
+      "rationale": "A moldura promete movimento sem dizer o efeito; a leitura decide se há verbo concreto no lugar.",
+      "problematic_example": "O artigo mergulha fundo no cenário atual da cooperação.",
+      "legitimate_counterexample": "O Regulamento de 2020 reduziu o prazo de transmissão.",
+      "provenance": [
+        "gabinete-prosa-cliches",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-SUBSTANTIVO-DECORATIVO",
+      "purpose": "Localizar substantivo abstrato usado como moldura decorativa.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "lexical_candidate_then_semantic_judgment",
+        "matcher": "word_list",
+        "values": [
+          "jornada",
+          "essência",
+          "universo de",
+          "tapeçaria",
+          "sinfonia",
+          "panorama",
+          "paradigma",
+          "mosaico"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Uso técnico ou historicamente consolidado, como paradigma no sentido de Kuhn ou jornada de trabalho."
+      ],
+      "rationale": "A metáfora decorativa troca o termo literal por moldura; ecossistema fica em PROIBIDO-PT-JARGAO-ENGENHARIA.",
+      "problematic_example": "O panorama da cooperação revela um mosaico de práticas.",
+      "legitimate_counterexample": "A jornada de trabalho dos servidores entra no cálculo do prazo.",
+      "provenance": [
+        "gabinete-prosa-cliches",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-PERIODO-LONGO",
+      "purpose": "Localizar período com mais de 40 palavras de prosa própria para exame de divisão.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "metric_candidate_then_semantic_judgment",
+        "matcher": "sentence_length",
+        "max_words": 40,
+        "excluded_from_count": [
+          "double_quoted_passage",
+          "parenthetical_with_year"
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Período cujo comprimento vem de enumeração necessária ou de dispositivo transcrito."
+      ],
+      "rationale": "O teto de 40 palavras vem do teste B3 da prosa jurídica. A contagem ignora passagem entre aspas duplas e parêntese com ano, que são citação e referência; o comprimento só localiza candidato, e a leitura decide se a divisão ganha clareza.",
+      "problematic_example": "Um período que encadeia premissa, ressalva, duas subordinadas e conclusão sem pausa até passar de quarenta palavras.",
+      "legitimate_counterexample": "Um período longo que enumera os quatro arranjos examinados, cada um em poucas palavras.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-ENUMERACAO-AMBIGUA",
+      "purpose": "Localizar enumeração com 'e' encadeados, que confunde itens e categorias.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "pattern_candidate_then_semantic_judgment",
+        "matcher": "regex",
+        "value": "(?<![\\w-])[^\\s,.;:!?()]+\\s+e\\s+(?:[^\\s,.;:!?()]+\\s+){1,2}e\\s+[^\\s,.;:!?()]+"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Nome próprio, título ou expressão fixa com duas conjunções, como 'ensino e pesquisa e extensão' citado."
+      ],
+      "rationale": "Teste B8 da prosa jurídica: 'e' encadeados, aposto dentro de enumeração e item que muda de categoria no meio da lista. O padrão só localiza três termos curtos ligados por dois 'e' seguidos; os demais casos dependem de leitura.",
+      "problematic_example": "A rede reúne juízes e servidores e autoridades centrais e peritos.",
+      "legitimate_counterexample": "A rede reúne juízes, servidores, autoridades centrais e peritos.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-CADEIA",
+      "purpose": "Localizar gerúndio encadeado e relativo 'o qual' ou 'cujo' em sequência no mesmo período.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "pattern_candidate_then_semantic_judgment",
+        "matcher": "regex",
+        "value": "(?<!\\w)(?!(?:quando|comando|bando|brando|contrabando|memorando|nefando|venerando|doutorando|mestrando|graduando|formando|educando|reeducando|orientando|alimentando|adotando|usucapiendo|dividendo|adendo|remendo|tremendo|horrendo|estupendo|lindo|fernando|orlando)(?!\\w))\\w+[aeioô]ndo(?!\\w)[^.;:!?\\n]{0,80}?(?<!\\w)(?!(?:quando|comando|bando|brando|contrabando|memorando|nefando|venerando|doutorando|mestrando|graduando|formando|educando|reeducando|orientando|alimentando|adotando|usucapiendo|dividendo|adendo|remendo|tremendo|horrendo|estupendo|lindo|fernando|orlando)(?!\\w))\\w+[aeioô]ndo(?!\\w)|(?<!\\w)(?:(?:[oa]s?\\s+qua(?:l|is))|cuj[oa]s?)(?!\\w)[^.;:!?\\n]{1,160}?(?<!\\w)(?:(?:[oa]s?\\s+qua(?:l|is))|cuj[oa]s?)(?!\\w)"
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Gerúndio de tempo ou modo isolado que a leitura mostra necessário."
+      ],
+      "rationale": "Teste B9 da prosa jurídica: cadeia de gerúndios ou de relativos adia o verbo principal e esconde quem faz o quê.",
+      "problematic_example": "O Tribunal decidiu, considerando a confiança mútua e reconhecendo a autonomia, pela entrega, a qual cabia ao juiz cujo despacho a qual parte impugnou.",
+      "legitimate_counterexample": "O Tribunal decidiu pela entrega. A confiança mútua e a autonomia do juiz de execução sustentam a decisão.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    },
+    {
+      "rule_id": "ALERTA-PT-CACOETE",
+      "purpose": "Localizar palavra repetida como tique acima de uma ocorrência a cada duas mil palavras.",
+      "classification": "contextual_alert",
+      "scope": "Prosa própria do manuscrito acadêmico em português.",
+      "languages": [
+        "pt-BR"
+      ],
+      "severity": "warn",
+      "stages": [
+        "draft",
+        "edit",
+        "translate",
+        "review",
+        "final_check"
+      ],
+      "verification": {
+        "mode": "metric_candidate_then_semantic_judgment",
+        "matcher": "frequency",
+        "per_words": 2000,
+        "max_per_window": 1,
+        "groups": [
+          [
+            "próprio",
+            "própria",
+            "próprios",
+            "próprias"
+          ],
+          [
+            "concreto",
+            "concreta",
+            "concretos",
+            "concretas"
+          ],
+          [
+            "quadro"
+          ],
+          [
+            "demonstra"
+          ],
+          [
+            "portanto"
+          ]
+        ]
+      },
+      "protected_contexts": [
+        "quotation",
+        "citation",
+        "source_title",
+        "technical_term"
+      ],
+      "exceptions": [
+        "Termo técnico repetido por função, como quadro normativo definido no artigo ou concreto em controle concreto de constitucionalidade."
+      ],
+      "rationale": "Teste C6 da prosa jurídica: o excesso só aparece na contagem, e a leitura decide se a repetição é tique ou terminologia.",
+      "problematic_example": "O próprio Tribunal aplica o próprio critério ao próprio caso concreto.",
+      "legitimate_counterexample": "O controle concreto de constitucionalidade reaparece porque é o objeto de cada seção.",
+      "provenance": [
+        "gabinete-prosa-frase",
+        "academico-prosa-academica"
+      ]
+    }
+  ],
+  "limits": [
+    "Correspondência lexical apenas localiza candidatos e não sustenta inferência sobre autoria por IA.",
+    "O relatório não certifica autoria, originalidade, autenticidade humana ou qualidade científica.",
+    "Julgamento semântico e escolha humana não são inferidos de um arquivo JSON.",
+    "Citações, títulos de fontes e termos técnicos protegidos são sinalizados sem alteração.",
+    "Os vetos lexicais em português não são traduzidos mecanicamente para outros idiomas.",
+    "Prosa lateral, frase-síntese abstrata, camada explicativa inócua e abertura órfã dependem de leitura e não têm detector lexical.",
+    "Regras com severidade block_if_confirmed localizam candidatos; a avaliação contextual confirmada bloqueia a entrega, e a dispensa exige razão localizada.",
+    "Na conferência final, candidato de regra block_if_confirmed sem avaliação contextual registrada impede a entrega com delivery_status assessment_required.",
+    "Comprimento de período, frequência de palavra e padrões de enumeração e de cadeia só localizam candidatos de leitura e nunca bloqueiam a entrega."
+  ]
+}

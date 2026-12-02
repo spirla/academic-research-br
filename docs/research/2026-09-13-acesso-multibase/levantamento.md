@@ -1,0 +1,52 @@
+# Bases científicas, MCPs e plugins: levantamento para a configuração por estudo
+
+Conferido em 13/09/2026. Esta pesquisa atende à ampliação expressa do pesquisador e examina capacidades de acesso. Não substitui a base metodológica já estudada nem constitui teste integral dos serviços. O produto permanece geral: exemplos abaixo são opções de configuração, não disciplinas ou fornecedores obrigatórios no código.
+
+## Resultado para a arquitetura
+
+O protocolo do artigo deve conter as bases escolhidas pelo pesquisador e as rotas observadas para cada uma. A condução usa MCP, API, navegador ou exportação conforme disponibilidade. Todo repositório informado recebe consulta ou pendência identificada. Uma base não pode desaparecer porque outro agregador também indexa parte de seu conteúdo. A lista será ordenada por pertinência ao objeto, contribuição/qualidade examinada e impacto contextualizado; posteriormente vêm snowball de uma camada e contraste/complementação pelo Consensus.
+
+Nenhum conector sozinho demonstra cobertura de todas as bases. A mesma obra encontrada em várias bases conserva ocorrências de descoberta, mas não vira várias evidências independentes. Copiar a lista de provedores para uma whitelist de runtime contrariaria o pedido.
+
+## Canais observados e limites
+
+| Exemplo de fonte | Capacidade documentada | Consequência para o estudo |
+|---|---|---|
+| Google Scholar | Busca, versões alternativas, trabalhos relacionados, citantes e exportação bibliográfica. A ajuda informa que não oferece acesso em massa e limita resultados por consulta. [Ajuda oficial](https://scholar.google.com/intl/en/scholar/help.html) | Registrar percurso, consultas e páginas efetivamente examinadas. MCP comunitário não deve ser apresentado como API oficial do Google nem como cobertura irrestrita. |
+| Web of Science | Starter oferece busca/metadados e acesso por chave, condicionado ao plano; Expanded oferece metadados e relações mais amplos e exige licença. [Starter](https://developer.clarivate.com/apis/wos-starter), [Expanded](https://developer.clarivate.com/apis/wos) | A assinatura da interface e a permissão de API são verificações distintas. Pode-se usar interface institucional observada quando a API não estiver disponível. O pesquisador está providenciando acesso. |
+| HeinOnline | Law Journal Library documenta busca por texto e campos, filtros, referências/citações e exportação RIS. [Guia do provedor](https://heinonline.org/HeinDocs/LawJournal_QuickRefGuide.pdf) | Candidato ao percurso por interface e exportação autorizadas. Não foi confirmado um MCP público oficial de busca HeinOnline nesta rodada. Ausência nessa busca não prova inexistência. |
+| OpenAlex | API geral de pesquisa, filtros, entidades e paginação; documentação atual oferece uso inicial sem chave. [Referência atual](https://help.openalex.org/api/) | Candidato à rota programática geral. Guardar campos e limites do momento; a documentação antiga redireciona ao novo centro de ajuda. |
+| Crossref | API pública sem cadastro para metadados depositados, identificadores, referências e atualizações quando disponíveis. [Documentação](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) | Útil para descoberta e reconciliação de identidade. Um registro bibliográfico não assegura acesso ao PDF nem lista completa de referências. |
+| SciELO | Busca própria com campos, idioma de publicação e ano. [Busca e sintaxe](https://search.scielo.org/) | Exemplo pertinente à cobertura PT, sem transformar idioma da interface em idioma do artigo. |
+| Oasisbr e BDTD | Oasisbr integra produção científica brasileira/portuguesa e conteúdo BDTD; BDTD encaminha o texto completo ao repositório responsável. [Oasisbr](https://oasisbr.ibict.br/vufind/faq/home), [BDTD](https://bdtd.ibict.br/vufind/faq/home) | Artigos e outros tipos documentais entram conforme elegibilidade. Repositório primário e agregador permanecem separados. |
+| Fontes disciplinares | O catálogo Anthropic inclui PubMed, bioRxiv/medRxiv e outras capacidades de ciências da vida. [Marketplace do mantenedor](https://github.com/anthropics/life-sciences) | São exemplos configuráveis; não se impõem a um artigo jurídico, de engenharia química ou de outra área. Nenhuma lista disciplina toda a pesquisa. |
+
+Semantic Scholar e CORE também foram examinados como candidatos por documentação e integrações mencionadas; a abertura de suas páginas principais de API retornou 403 nesta ferramenta. Isso é limite desta verificação, não indisponibilidade demonstrada da API. A instalação efetiva e chamadas reais desses serviços não foram testadas nesta rodada.
+
+## MCPs e plugins encontrados
+
+| Candidato | Natureza e capacidade declarada | Avaliação desta rodada |
+|---|---|---|
+| Anthropic Life Sciences | Marketplace mantido pela Anthropic com manifestos para PubMed, Wiley Scholar Gateway, bioRxiv e Consensus. [Repositório](https://github.com/anthropics/life-sciences) | Catálogo e manifestos consultados. Não importar o pacote inteiro nem suas preferências metodológicas. Termos pertencem a cada serviço. |
+| Wiley Scholar Gateway | Conector oficial descrito pela Claude Academy; acesso a trechos de artigos Wiley no âmbito documentado. [Tutorial oficial](https://academy.claude.com/tutorials/using-the-scholar-gateway-connector-in-claude) | O README do marketplace fala em conta gratuita, enquanto o tutorial explica assinatura/trial e acesso AI. Não prometer gratuidade integral ou cobertura de outras editoras. |
+| Scite | Conector oficial Claude e MCP do provedor, com busca e contexto de citações; requer assinatura segundo o provedor. [Anúncio oficial](https://scite.ai/blog/scite-claude-connector) | Pode complementar análise de influência e contrapontos quando habilitado. Classificação de citação não substitui leitura ou decisão científica. |
+| Exa | Encontrado no catálogo Claude oficial local; servidor do mantenedor oferece busca e pesquisa, inclusive materiais acadêmicos. [Repositório](https://github.com/exa-labs/exa-mcp-server) | Ferramenta de descoberta geral, não prova de consulta direta a WoS ou HeinOnline. Documentação consultada; não executado. |
+| SciSpace | Consta da lista de plugins disponíveis do Codex, não instalado. O provedor declara fontes como OpenAlex, Semantic Scholar e Google Scholar. [Ajuda do provedor](https://www.scispace.com/help/en/articles/10706821-how-scispace-search-works) | Candidato a teste de complementaridade. A cobertura anunciada do produto não prova que cada função seja exposta pelo conector disponível no Codex. |
+| Sider Scholar | Consta da lista de plugins disponíveis fornecida pelo Codex, não instalado. | Não houve contrato de ferramenta ou chamada observada. Não lhe atribuir cobertura específica. |
+| dihannahdi/google-scholar-mcp | Comunitário, declara busca Scholar e opção SerpAPI. [Repositório](https://github.com/dihannahdi/google-scholar-mcp) | README e metadados consultados. Afirmação promocional de disponibilidade total não foi adotada. Não é API oficial Google. |
+| JackKuo666/Google-Scholar-MCP-Server | Comunitário, usa scholarly e coleta web segundo o README. [Repositório](https://github.com/JackKuo666/Google-Scholar-MCP-Server) | Alternativa comparada, sem execução. OREADME declara MIT, mas a API GitHub não identificou licença; conferir arquivo antes de reutilizar código. |
+| psiQAQ/zotero-agent | Plugin Zotero comunitário com MCP e integração declarada à API Starter do WoS. [Contrato WoS](https://github.com/psiQAQ/zotero-agent/blob/main/docs/web-of-science.md) | Requer chave/acesso. Não instalado, nem substitui automaticamente o Zotero já preservado. O contrato não anuncia Expanded ou coleta integral de rede de citações. |
+| cookjohn/wos-skills | Skills comunitárias via Chrome DevTools, sessão institucional e chamadas internas WoS. [Repositório](https://github.com/cookjohn/wos-skills) | API interna não equivale à API pública documentada; depende de sessão/interface e mudanças do site. Candidato documental, sem adoção ou execução. |
+| veale/academic-mcp | MCP comunitário com Zotero, Semantic Scholar, OpenAlex, Primo e rotas de obtenção; README descreve também tratamento de periódicos jurídicos/HeinOnline. [Repositório](https://github.com/veale/academic-mcp) | Amplo, mas acoplado a serviços e configurações institucionais. A rota HeinOnline declarada não é MCP oficial Hein. Não executar o conjunto ou adotar seus automatismos por conveniência. |
+
+A inspeção local encontrou Zotero e Data Analytics habilitados na configuração Codex. Suas capacidades não podem ser inferidas apenas desse registro; Zotero/Consensus não apareceram no inventário de ferramentas deste agente. A conta e o conector Consensus foram informados pelo pesquisador e devem ser redescobertos no ambiente de execução. Nada foi instalado, removido, comprado, autenticado ou enviado a biblioteca pessoal nesta rodada.
+
+## Contrato de obtenção, procedência e ingestão
+
+Todas as obras selecionadas entram na contabilização do corpus PDF/MD. O esforço de obtenção prioriza as mais pertinentes/influentes, explora rotas autorizadas e não converte inacessibilidade em irrelevância. A fonte bibliográfica canônica aponta à publicação oficial. URL efetiva do download, versão e cadeia PDF→MD ficam em campos técnicos separados; isso permite usar cópia de terceiro sem falsear a origem de obtenção. Anna’s Archive e Sci-Hub foram indicados pelo pesquisador; a indicação é registrada, sem presumir autorização para obter qualquer conteúdo ou dispensar controles de identidade/versão.
+
+O snowball tem uma camada: referências das sementes congeladas. Cruzar referências compartilhadas e lacunas pode revelar complementos indispensáveis, mas frequência local não equivale a impacto global. Descobertos não viram sementes automaticamente. Os complementos incorporados também exigem PDF/MD ou pendência explícita. Depois, o contraste com Consensus compara o corpus formado, itens exclusivos e possíveis divergências, voltando às fontes quando necessário.
+
+## Evidência e pendências
+
+[Registro da pesquisa](escopo-e-buscas.md) e [metadados dos repositórios](repositories.json) permitem localizar o percurso. Foram feitas leituras de documentação, catálogo e API pública GitHub; não testes funcionais dos MCPs. Não é auditoria de todo o código desses pacotes. O próximo passo de desenvolvimento é implementar os contratos gerais dos tickets 15–17 e demonstrar rotas efetivamente disponíveis, mantendo o acesso institucional em estado pendente até existir.

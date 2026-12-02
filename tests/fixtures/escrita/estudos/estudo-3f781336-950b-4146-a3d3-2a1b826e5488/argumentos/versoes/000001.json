@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "version": 1,
+  "current_argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+  "history": [
+    {
+      "argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+      "argument_version": 1,
+      "status": "active",
+      "study_version": 1,
+      "note_ids": [
+        "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "evt-argumento-35abef56-bce8-4f30-b6a6-552c6de3050b",
+      "kind": "argument_recorded",
+      "argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+      "origin": "model_derived",
+      "recorded_at": "2026-09-13T12:40:04+00:00"
+    }
+  ],
+  "notice": "O histórico registra operações e origens informadas; não certifica julgamento acadêmico nem autentica identidade humana."
+}

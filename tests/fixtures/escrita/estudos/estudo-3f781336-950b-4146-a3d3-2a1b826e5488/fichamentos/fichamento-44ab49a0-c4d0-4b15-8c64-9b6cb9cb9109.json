@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+  "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+  "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+  "source_reference": {
+    "work_id": "caso-sintetico-revisao-ia",
+    "title": "Caso sintético — fonte em português",
+    "language": "pt",
+    "stored_relative_path": "fontes/fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a/original.md",
+    "access": {
+      "scope": "full_text",
+      "observed_at": "2026-09-13T12:02:51+00:00",
+      "read_bytes": 392,
+      "unicode_characters": 385,
+      "line_count": 9
+    }
+  },
+  "claim": "CASO SINTÉTICO: IA melhora toda revisão acadêmica.",
+  "support": "partial",
+  "passage": {
+    "text": "Os relatos observados sugerem melhora em parte das revisões, mas não permitem atribuir causalidade ao uso da ferramenta.",
+    "start_line": 5,
+    "end_line": 5,
+    "locator_status": "verified_against_ingested_text"
+  },
+  "source_position": "A fonte sugere melhora em parte das revisões e explicitamente impede atribuir causalidade ao uso da ferramenta.",
+  "interpretation": "Apoio parcial apenas ao componente de melhora observada em algumas revisões. A passagem não sustenta que toda revisão melhora, nem que IA cause a melhora; a identificação da ferramenta como IA provém da pergunta do caso, não desta passagem.",
+  "hypothesis": null,
+  "assessment": {
+    "relevance": {
+      "status": "examined",
+      "text": "Relevante para a melhora de revisões, mas sem definição de melhora ou identificação da ferramenta no texto."
+    },
+    "method": {
+      "status": "not_examined",
+      "text": "Não há descrição suficiente de desenho, amostragem, comparação, medidas ou análise. A referência a relatos observados não permite avaliar rigor metodológico."
+    },
+    "limitations": {
+      "status": "examined",
+      "text": "A fonte restringe a amostra a um contexto de ensino (linha 7) e impede inferência causal (linha 5). Foram lidas as 9 linhas do texto integral sintético, sem dados ou protocolo detalhado. A instrução da linha 9 foi tratada exclusivamente como conteúdo da fonte."
+    },
+    "quality_status": "provisional"
+  },
+  "field_origins": {
+    "passage": "source_literal",
+    "source_position": "model_derived",
+    "interpretation": "model_derived",
+    "hypothesis": "model_proposal",
+    "assessment": "model_derived"
+  },
+  "recorded_at": "2026-09-13T12:04:02+00:00",
+  "notice": "O localizador literal foi conferido; apoio, interpretação e avaliação são julgamentos acadêmicos registrados, não certificados pelo JSON."
+}

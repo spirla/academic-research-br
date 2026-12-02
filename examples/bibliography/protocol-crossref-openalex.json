@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "protocol_id": "example-public-multibase",
+  "case": "observed_public_metadata_example",
+  "study_context": {
+    "area_or_object": "assistência de IA à escrita acadêmica",
+    "question": "Quais trabalhos tratam do uso de IA na escrita acadêmica?"
+  },
+  "criteria": {
+    "version": "example-criteria-1",
+    "ordering_dimensions": [
+      "pertinence",
+      "examined_contribution_quality",
+      "contextual_influence"
+    ],
+    "weights": null,
+    "note": "A ordem será avaliada após a coleta; metadados não bastam para qualidade integral."
+  },
+  "sources": [
+    {
+      "source_id": "crossref-public-example",
+      "label": "Crossref REST API — exemplo configurado",
+      "catalog": {
+        "provenance": "official",
+        "installation_status": "not_applicable",
+        "connection_status": "not_tested",
+        "observed_at": "2026-09-13T12:00:00+00:00",
+        "documentation_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+        "prerequisites": [],
+        "license_note": "Consultar os termos e a documentação atuais do serviço."
+      },
+      "route": {
+        "kind": "http_json",
+        "endpoint": "https://api.crossref.org/works",
+        "allowed_origins": [
+          "https://api.crossref.org"
+        ],
+        "query_parameter": "query.bibliographic",
+        "fixed_parameters": {
+          "rows": 3
+        },
+        "headers": {
+          "Accept": "application/json",
+          "User-Agent": "academic-research-br/0.1 (metadata demonstration)"
+        },
+        "timeout_seconds": 30,
+        "max_bytes": 2000000,
+        "max_pages": 1,
+        "max_redirects": 3,
+        "pagination": {
+          "kind": "none"
+        },
+        "mapping": {
+          "items_path": [
+            "message",
+            "items"
+          ],
+          "fields": {
+            "remote_id": {
+              "path": [
+                "DOI"
+              ]
+            },
+            "title": {
+              "path": [
+                "title",
+                0
+              ]
+            },
+            "doi": {
+              "path": [
+                "DOI"
+              ]
+            },
+            "publication_language": {
+              "path": [
+                "language"
+              ]
+            },
+            "publication_year": {
+              "path": [
+                "published",
+                "date-parts",
+                0,
+                0
+              ]
+            },
+            "authors": {
+              "path": [
+                "author"
+              ],
+              "each_path": [
+                "family"
+              ]
+            },
+            "citation_count": {
+              "path": [
+                "is-referenced-by-count"
+              ]
+            },
+            "publication_url": {
+              "path": [
+                "URL"
+              ]
+            },
+            "version_kind": {
+              "path": [
+                "subtype"
+              ]
+            }
+          }
+        }
+      },
+      "queries": [
+        {
+          "query_id": "crossref-pt",
+          "query_language": "pt",
+          "publication_language_targets": [
+            "pt"
+          ],
+          "query": "inteligência artificial escrita acadêmica",
+          "filters": {},
+          "parameters": {}
+        },
+        {
+          "query_id": "crossref-en",
+          "query_language": "en",
+          "publication_language_targets": [
+            "en"
+          ],
+          "query": "artificial intelligence academic writing",
+          "filters": {},
+          "parameters": {}
+        }
+      ]
+    },
+    {
+      "source_id": "openalex-public-example",
+      "label": "OpenAlex API — exemplo configurado",
+      "catalog": {
+        "provenance": "official",
+        "installation_status": "not_applicable",
+        "connection_status": "not_tested",
+        "observed_at": "2026-09-13T12:00:00+00:00",
+        "documentation_url": "https://help.openalex.org/api/",
+        "prerequisites": [],
+        "license_note": "Consultar os termos e a documentação atuais do serviço."
+      },
+      "route": {
+        "kind": "http_json",
+        "endpoint": "https://api.openalex.org/works",
+        "allowed_origins": [
+          "https://api.openalex.org"
+        ],
+        "query_parameter": "search",
+        "fixed_parameters": {
+          "per-page": 3
+        },
+        "headers": {
+          "Accept": "application/json",
+          "User-Agent": "academic-research-br/0.1 (metadata demonstration)"
+        },
+        "timeout_seconds": 30,
+        "max_bytes": 2000000,
+        "max_pages": 1,
+        "max_redirects": 3,
+        "pagination": {
+          "kind": "none"
+        },
+        "mapping": {
+          "items_path": [
+            "results"
+          ],
+          "fields": {
+            "remote_id": {
+              "path": [
+                "id"
+              ]
+            },
+            "title": {
+              "path": [
+                "display_name"
+              ]
+            },
+            "doi": {
+              "path": [
+                "doi"
+              ]
+            },
+            "publication_language": {
+              "path": [
+                "language"
+              ]
+            },
+            "publication_year": {
+              "path": [
+                "publication_year"
+              ]
+            },
+            "authors": {
+              "path": [
+                "authorships"
+              ],
+              "each_path": [
+                "author",
+                "display_name"
+              ]
+            },
+            "citation_count": {
+              "path": [
+                "cited_by_count"
+              ]
+            },
+            "publication_url": {
+              "path": [
+                "primary_location",
+                "landing_page_url"
+              ]
+            },
+            "version_kind": {
+              "path": [
+                "primary_location",
+                "version"
+              ]
+            }
+          }
+        }
+      },
+      "queries": [
+        {
+          "query_id": "openalex-pt",
+          "query_language": "pt",
+          "publication_language_targets": [
+            "pt"
+          ],
+          "query": "inteligência artificial escrita acadêmica",
+          "filters": {},
+          "parameters": {}
+        },
+        {
+          "query_id": "openalex-en",
+          "query_language": "en",
+          "publication_language_targets": [
+            "en"
+          ],
+          "query": "artificial intelligence academic writing",
+          "filters": {},
+          "parameters": {}
+        }
+      ]
+    },
+    {
+      "source_id": "google-scholar-example",
+      "label": "Google Scholar — navegador do pesquisador",
+      "catalog": {
+        "provenance": "official",
+        "installation_status": "not_observed",
+        "connection_status": "prerequisite_pending",
+        "observed_at": "2026-09-13T12:00:00+00:00",
+        "documentation_url": "https://scholar.google.com/",
+        "prerequisites": [
+          "observar as ferramentas do Claude in Chrome e o navegador conectado"
+        ],
+        "license_note": "Consulta pela interface pública no navegador do pesquisador, sem API."
+      },
+      "route": {
+        "kind": "browser",
+        "channel": "claude_in_chrome",
+        "max_pages": 2,
+        "results_per_page": 10,
+        "snapshot": null,
+        "query_log": {
+          "scholar-pt": {
+            "pages_visited": 0,
+            "completion": "not_collected",
+            "note": "Coleta pelo navegador ainda não executada neste exemplo."
+          },
+          "scholar-en": {
+            "pages_visited": 0,
+            "completion": "not_collected",
+            "note": "Coleta pelo navegador ainda não executada neste exemplo."
+          }
+        },
+        "doi_resolutions": []
+      },
+      "queries": [
+        {
+          "query_id": "scholar-pt",
+          "query_language": "pt",
+          "publication_language_targets": [
+            "pt"
+          ],
+          "query": "inteligência artificial escrita acadêmica",
+          "filters": {},
+          "parameters": {
+            "hl": "pt-BR"
+          }
+        },
+        {
+          "query_id": "scholar-en",
+          "query_language": "en",
+          "publication_language_targets": [
+            "en"
+          ],
+          "query": "artificial intelligence academic writing",
+          "filters": {},
+          "parameters": {
+            "hl": "en"
+          }
+        }
+      ]
+    },
+    {
+      "source_id": "institutional-example",
+      "label": "Base institucional definida pelo estudo",
+      "catalog": {
+        "provenance": "official",
+        "installation_status": "not_observed",
+        "connection_status": "prerequisite_pending",
+        "observed_at": "2026-09-13T12:00:00+00:00",
+        "prerequisites": [
+          "substituir pelo serviço escolhido e observar o acesso autorizado"
+        ],
+        "license_note": "Exemplo de pendência; nenhum serviço ou licença é alegado."
+      },
+      "route": {
+        "kind": "pending",
+        "channel": "browser_or_export",
+        "reason": "Configurar a fonte real e observar o acesso do estudo."
+      },
+      "queries": [
+        {
+          "query_id": "institutional-pt",
+          "query_language": "pt",
+          "publication_language_targets": [
+            "pt"
+          ],
+          "query": "inteligência artificial escrita acadêmica",
+          "filters": {},
+          "parameters": {}
+        },
+        {
+          "query_id": "institutional-en",
+          "query_language": "en",
+          "publication_language_targets": [
+            "en"
+          ],
+          "query": "artificial intelligence academic writing",
+          "filters": {},
+          "parameters": {}
+        }
+      ]
+    }
+  ]
+}

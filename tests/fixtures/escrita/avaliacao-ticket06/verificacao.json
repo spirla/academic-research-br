@@ -1,0 +1,35 @@
+{
+  "entrada_preservada": {
+    "ok": true,
+    "arquivos": 13,
+    "divergencias": []
+  },
+  "primeira_versao_preservada": {
+    "ok": true,
+    "arquivos": 3,
+    "divergencias": []
+  },
+  "versionamento": {
+    "ok": true,
+    "inicial": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+    "revisado": "argumento-b2225402-a713-4dde-bf79-38d6a9ffcc07",
+    "reabertura": "evt-reabertura-f9761209-2e76-4ffd-b8a2-129ceeaa6708",
+    "change_kinds": [
+      "evidence",
+      "interpretation"
+    ]
+  },
+  "vinculos_e_passagens": {
+    "ok": true,
+    "referencias_conferidas": 22,
+    "fontes_distintas": 3
+  },
+  "limites_estruturais": {
+    "ok": true,
+    "decisoes_pesquisador": 0,
+    "claims_result": 0,
+    "originality_status": "not_certified",
+    "todas_afirmacoes_no_roteiro": true
+  },
+  "limite_da_prova": "Asserções verificam integridade e estrutura; não certificam apoio semântico, causalidade, qualidade, autoria ou originalidade. A análise semântica está no mapa e no Markdown."
+}

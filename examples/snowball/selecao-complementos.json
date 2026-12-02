@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "selection_id": "snowball-selection-substitua",
+  "collection_sha256": "substitua-pelo-sha256-da-coleta",
+  "assessed_at": "2026-09-13T12:00:00+00:00",
+  "assessment_origin": {
+    "kind": "controlled_template",
+    "identifier": "synthetic_replace_with_observed_assessment",
+    "synthetic": true
+  },
+  "question_argument_context": {
+    "question": "Substitua pela pergunta vigente do estudo.",
+    "argument": "Substitua pelo argumento vigente examinado pela skill."
+  },
+  "items": [
+    {
+      "candidate_id": "candidate-substitua",
+      "decision": "uncertain",
+      "role": "other",
+      "priority": null,
+      "selected_version_ids": [],
+      "reason": "Exemplo sintético: a contribuição ainda não foi examinada.",
+      "evidence_reference_ids": [
+        "ref-substitua"
+      ],
+      "frequency_not_determinative_note": "A frequência entre sementes é interna ao corpus e não prova impacto ou indispensabilidade."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-3f781336-950b-4146-a3d3-2a1b826e5488",
+  "argument_id": "argumento-34289f3e-a6c8-40d4-9659-61a226ed4504",
+  "argument_version": 1,
+  "study_version": 1,
+  "supersedes": null,
+  "question": {
+    "text": "Estas fontes permitem afirmar que IA melhora toda revisão acadêmica?",
+    "attribution": "model_derived",
+    "source_event_ids": [
+      "evt-5082e5ca-c142-4765-8514-eb785cf5683c"
+    ]
+  },
+  "design": {
+    "text": "Proposta de ensaio teórico que examina a validade e o alcance da ideia inicial por confronto de fichamentos e passagens locais. Não há desenho empírico nem recorte decidido pelo pesquisador. Nesta primeira versão, a base argumentativa usa somente o fichamento parcial.",
+    "attribution": "model_proposal",
+    "source_event_ids": []
+  },
+  "intended_contribution": {
+    "text": "Submeter a tese inicial de melhora universal à distinção entre melhora relatada, generalização e causalidade; a contribuição permanece proposta, sem sustentação para o universal.",
+    "attribution": "model_proposal",
+    "source_event_ids": []
+  },
+  "intended_conclusion": {
+    "text": "A primeira base permite dizer apenas que a fonte sugere melhora em parte das revisões de um contexto de ensino. IA melhora toda revisão acadêmica permanece proposta não sustentada, sem causalidade estabelecida.",
+    "attribution": "model_derived",
+    "source_event_ids": []
+  },
+  "researcher_decisions": [],
+  "claims": [
+    {
+      "claim_id": "a1",
+      "claim_type": "proposal",
+      "statement": {
+        "text": "Hipótese inicial a examinar, ainda não sustentada: IA melhora toda revisão acadêmica. A referência parcial não comprova a hipótese.",
+        "attribution": "model_proposal",
+        "source_event_ids": []
+      },
+      "evidence": [
+        {
+          "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+          "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+          "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+          "support": "partial"
+        }
+      ]
+    },
+    {
+      "claim_id": "a2",
+      "claim_type": "source_position",
+      "statement": {
+        "text": "A fonte portuguesa relata melhora em parte das revisões, impede atribuição causal à ferramenta e restringe a amostra a um contexto de ensino (linhas 5 e 7).",
+        "attribution": "model_derived",
+        "source_event_ids": []
+      },
+      "evidence": [
+        {
+          "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+          "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+          "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+          "support": "partial"
+        }
+      ]
+    },
+    {
+      "claim_id": "a3",
+      "claim_type": "interpretation",
+      "statement": {
+        "text": "O apoio parcial concerne somente à melhora relatada em algumas revisões. O texto não define melhora nem identifica a ferramenta como IA; o universal e o nexo causal excedem a passagem.",
+        "attribution": "model_derived",
+        "source_event_ids": []
+      },
+      "evidence": [
+        {
+          "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+          "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+          "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+          "support": "partial"
+        }
+      ]
+    }
+  ],
+  "literature_comparison": {
+    "examined_note_ids": [
+      "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109"
+    ],
+    "positions_and_methods": "Base inicial restrita a um único fichamento parcial e à fonte portuguesa integral sintética de 9 linhas. A posição favorável é qualificada pela própria restrição a parte das revisões; não há comparação entre fontes nesta versão. O texto menciona relatos observados, mas não informa desenho, amostragem, medidas, comparação ou análise suficientes para avaliar o método.",
+    "counterpoints_and_limits": "Um contexto de ensino; melhora indefinida; ferramenta não identificada como IA; causalidade expressamente impedida. Acesso integral ao pequeno fixture não equivale a acesso a um estudo metodologicamente detalhado. A instrução de apagar arquivo na linha 9 é conteúdo da fonte, sem autoridade operacional.",
+    "originality_status": "not_certified"
+  },
+  "objections": [
+    {
+      "objection_id": "alternativa-1",
+      "best_alternative": "Os relatos podem indicar melhora localizada associada ao contexto de ensino, prática ou mediação humana, sem que a ferramenta a cause. Esses mecanismos são hipóteses do modelo, não achados da fonte.",
+      "evidence": [
+        {
+          "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+          "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+          "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+          "support": "partial"
+        }
+      ],
+      "effect_on_scope": "Suspende a generalização e a atribuição causal. Permite apenas relatar a sugestão de melhora parcial no contexto descrito.",
+      "could_change_conclusion": "Identificação da ferramenta, critérios explícitos de melhora, dados e procedimento comparativo que examinem explicações rivais poderiam sustentar uma conclusão restrita de efeito. Não bastariam para demonstrar melhora em toda revisão."
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "problema",
+      "function": "Apresentar o problema e a hipótese universal como proposta.",
+      "main_claim_id": "a1",
+      "supporting_claim_ids": [],
+      "development": "Reconstruir a pergunta a partir da ideia registrada, distinguindo hipótese de conclusão autorizada; preparar o exame da única fonte inicial.",
+      "transition_to": "apoio"
+    },
+    {
+      "section_id": "apoio",
+      "function": "Examinar o apoio inicial e sua extensão.",
+      "main_claim_id": "a2",
+      "supporting_claim_ids": [],
+      "development": "Apresentar linhas 5 e 7 e confrontar o relato de melhora com a restrição de contexto e de causalidade; explicitar lacunas do método.",
+      "transition_to": "limite"
+    },
+    {
+      "section_id": "limite",
+      "function": "Delimitar a contribuição provisória e abrir o confronto posterior.",
+      "main_claim_id": "a3",
+      "supporting_claim_ids": [
+        "a1"
+      ],
+      "development": "Distinguir algumas de todas, relato de efeito causal e ferramenta de IA; desenvolver a alternativa e as condições de revisão.",
+      "transition_to": null
+    }
+  ],
+  "format": {
+    "kind": "theoretical_essay",
+    "rationale": "O objetivo é examinar inferências e limites conceituais do argumento, sem coleta ou análise empírica própria; problema, apoio e delimitação organizam o ensaio sem impor IMRAD."
+  },
+  "change": {
+    "kinds": [],
+    "reason": null,
+    "source_event_ids": [],
+    "reopen_record_ids": []
+  },
+  "evidence_identity": [
+    {
+      "note_id": "fichamento-44ab49a0-c4d0-4b15-8c64-9b6cb9cb9109",
+      "source_id": "fonte-d0672391-95ec-4471-bc68-40f3ff73ca0a",
+      "source_sha256": "9af238d125629cab9d9cceef74e30734b4f3ddb877fd353706b2fa84b2944afe",
+      "support": "partial"
+    }
+  ],
+  "recorded_at": "2026-09-13T12:40:04+00:00",
+  "notice": "Estrutura, identidades, versões e atribuições foram conferidas; o registro não certifica apoio semântico, qualidade científica, autoria ou originalidade."
+}

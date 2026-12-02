@@ -1,0 +1,7 @@
+Synthetic source in English
+
+This file is a synthetic case created only to test the local helper.
+
+The observations contradict the claim that every revision became more accurate: several revisions preserved the original error.
+
+Declared limitation in this synthetic case: the observations do not measure long-term effects.

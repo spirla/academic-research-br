@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "study_id": "estudo-11111111-1111-4111-8111-111111111111",
+  "mode": "gerenciada",
+  "status": "em_andamento",
+  "version": 3,
+  "idea": "CASO SINTÉTICO: estudar responsabilidade na escrita acadêmica com IA.",
+  "events": [
+    {
+      "id": "evt-ideia-sintetica",
+      "kind": "human_input",
+      "actor": "pesquisador",
+      "origin": "observed",
+      "text": "CASO SINTÉTICO: estudar responsabilidade na escrita acadêmica com IA.",
+      "observed_at": "2026-09-13T12:00:00+00:00",
+      "synthetic": true
+    }
+  ],
+  "derived_summary": {
+    "kind": "derived_summary",
+    "origin": "model_derived",
+    "source_event_id": null,
+    "notice": "Fixture sintética; não declara decisão real.",
+    "decisions": [],
+    "proposals": [
+      {
+        "text": "Examinar a responsabilidade pela revisão das afirmações.",
+        "source_event_ids": []
+      }
+    ],
+    "rival_hypotheses": [],
+    "open_questions": [
+      {
+        "text": "Qual interpretação será adotada pelo pesquisador?",
+        "source_event_ids": []
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "delimitar-interpretacao",
+      "status": "pendente",
+      "delivery": "Registrar a interpretação escolhida e seu fundamento.",
+      "dependencies": []
+    }
+  ]
+}
