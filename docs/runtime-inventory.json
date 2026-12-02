@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "plugin_version": "3.3.0",
+  "plugin_version": "3.4.0",
   "inventory_state": "isolated_build_verified",
   "observed_on": "2026-10-16",
   "observed_git_head": "76cf8aa563f315d11b6cbabe258a632db1b4d128",

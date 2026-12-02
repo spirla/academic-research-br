@@ -13,7 +13,7 @@ import pytest
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BUILD_SCRIPT = PROJECT_ROOT / "scripts" / "build_distribution.py"
 INVENTORY = PROJECT_ROOT / "docs" / "runtime-inventory.json"
-PACKAGE_NAME = "academic-research-br"
+PACKAGE_NAME = "academico-digilex"
 EXPECTED_VERSION = json.loads((PROJECT_ROOT / ".codex-plugin/plugin.json").read_text())["version"]
 EXPECTED_SKILLS = set(json.loads(INVENTORY.read_text())["skills"])
 

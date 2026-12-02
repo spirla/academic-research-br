@@ -1,8 +1,8 @@
 # Empacotamento local do plugin
 
-## Estado da versão 3.3.0
+## Estado da versão 3.4.0
 
-A versão 3.3.0 oferece três distribuições isoladas: Codex, Claude Code e Antigravity. O núcleo acadêmico, as 14 skills e o auxiliar Python são comuns; cada artefato recebe apenas seu manifesto e seu adaptador em `references/harness.md`, e o alvo `claude` recebe também os agentes `agents/executor.md` (`high`) e `agents/advisor.md` (`high`, somente leitura), declarados em `targets.claude.host_files` do inventário. O manifesto do Cursor acompanha a versão do pacote.
+A versão 3.4.0 oferece três distribuições isoladas: Codex, Claude Code e Antigravity. O núcleo acadêmico, as 14 skills e o auxiliar Python são comuns; cada artefato recebe apenas seu manifesto e seu adaptador em `references/harness.md`, e o alvo `claude` recebe também os agentes `agents/executor.md` (`high`) e `agents/advisor.md` (`high`, somente leitura), declarados em `targets.claude.host_files` do inventário. O manifesto do Cursor acompanha a versão do pacote.
 
 O inventário acompanha `gates-escrita-v2.4.json`, `references/fase-final-de-prosa.md` e `references/revisao-de-ficha.md` da skill de fichamento: são 118 arquivos hasheados no destino `codex`, 117 no `claude` e 115 no `antigravity`, mais o recibo. Os hashes pertencem aos recibos de cada construção; não se declara instalação nem compatibilidade nativa de host.
 
@@ -18,17 +18,17 @@ O resultado tem esta forma:
 
 ```text
 distribuicoes/
-├── codex/academic-research-br/
+├── codex/academico-digilex/
 │   ├── .codex-plugin/plugin.json
 │   ├── references/harness.md        # cópia de adapters/codex.md
 │   └── distribution-receipt.json
-├── claude/academic-research-br/
+├── claude/academico-digilex/
     ├── .claude-plugin/plugin.json
     ├── agents/executor.md           # só no alvo claude
     ├── agents/advisor.md            # só no alvo claude
     ├── references/harness.md        # cópia de adapters/claude.md
     └── distribution-receipt.json
-└── antigravity/academic-research-br/
+└── antigravity/academico-digilex/
     ├── plugin.json
     ├── references/harness.md        # cópia de adapters/antigravity.md
     └── distribution-receipt.json
@@ -59,8 +59,8 @@ A regressão do empacotador confere determinismo, filtro de manifestos, agentes 
 Para uma conferência manual de relocabilidade, execute sem instalar:
 
 ```sh
-python3 -B /caminho/novo/distribuicoes/codex/academic-research-br/scripts/academic-research --help
-python3 -B /caminho/novo/distribuicoes/claude/academic-research-br/scripts/academic-research --help
+python3 -B /caminho/novo/distribuicoes/codex/academico-digilex/scripts/academic-research --help
+python3 -B /caminho/novo/distribuicoes/claude/academico-digilex/scripts/academic-research --help
 ```
 
 Construir não instala. A atualização autorizada usa o instalador nativo de cada host, preserva a versão anterior e confere versão, caminhos e hashes; o estado observado fica no documento de instalação da fonte.

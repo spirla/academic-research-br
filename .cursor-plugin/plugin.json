@@ -1,9 +1,9 @@
 {
-  "name": "academic-research-br",
-  "version": "3.3.0",
+  "name": "academico-digilex",
+  "version": "3.4.0",
   "description": "Percurso local e retomável para pesquisa acadêmica com participação humana visível.",
   "author": {
-    "name": "Academic Research BR"
+    "name": "Acadêmico Digilex"
   },
   "keywords": [
     "academic",

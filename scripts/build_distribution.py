@@ -15,7 +15,7 @@ from pathlib import Path, PurePosixPath
 from typing import Any, Dict, Iterable, List, Mapping, Optional, Sequence, Tuple
 
 
-PACKAGE_NAME = "academic-research-br"
+PACKAGE_NAME = "academico-digilex"
 SUPPORTED_TARGETS = ("codex", "claude", "antigravity", "cursor")
 RECEIPT_NAME = "distribution-receipt.json"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -290,7 +290,7 @@ def build_distributions(
         validate_manifest(source_bytes[manifest_source], target=target, version=version)
 
     output_dir.parent.mkdir(parents=True, exist_ok=True)
-    stage = Path(tempfile.mkdtemp(prefix=".academic-research-br-build-", dir=str(output_dir.parent)))
+    stage = Path(tempfile.mkdtemp(prefix=".academico-digilex-build-", dir=str(output_dir.parent)))
     counts: Dict[str, int] = {}
     try:
         for target in targets:

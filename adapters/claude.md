@@ -13,8 +13,8 @@ Atualize pelo instalador, a partir da fonte. Instalação não recarrega automat
 | Papel | Modelo | Como acionar |
 |---|---|---|
 | Redator | Opus 5.5 medium | Conversa principal. |
-| Advisor | Opus 5.5 high (`claude-opus-5-5`) | Agente `academic-research-br:advisor`, somente leitura. |
-| Mecânico | Haiku 5.5 high | Agente `academic-research-br:executor`. |
-| Prosa final | Opus 5.5 low | Agente `humanizer:revisor-de-prosa`, da skill `humanizer`. |
+| Advisor | Opus 5.5 high (`claude-opus-5-5`) | Agente `academico-digilex:advisor`, somente leitura. |
+| Mecânico | Haiku 5.5 high | Agente `academico-digilex:executor`. |
+| Prosa final | Opus 5.5 low | Agente `humanizar-digilex:revisor-de-prosa`, da skill `humanizer`. |
 
 A ferramenta de subagente aceita o modelo; o esforço vem da definição do agente. Se o modelo de um papel não estiver disponível, execute na conversa principal e avise.

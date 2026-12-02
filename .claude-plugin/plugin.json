@@ -1,9 +1,9 @@
 {
-  "name": "academic-research-br",
-  "version": "3.3.0",
+  "name": "academico-digilex",
+  "version": "3.4.0",
   "description": "Pesquisa e escrita acadêmica com participação contínua do pesquisador, bibliografia PT/EN e revisão adversarial.",
   "author": {
-    "name": "Academic Research BR"
+    "name": "Acadêmico Digilex"
   },
   "skills": "./skills/"
 }

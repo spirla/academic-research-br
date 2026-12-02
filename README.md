@@ -31,13 +31,13 @@ Você pede em linguagem natural; o assistente escolhe a skill. Também dá para 
 - **Leitura integral.** Fichamento exige a obra lida por inteiro e conferida uma segunda vez. Resumo e trecho servem para triagem, não para citar.
 - **Autoria separada.** O que você disse fica registrado como seu; o que a IA sugeriu fica identificado como proposta. Aprovar uma crítica, autorizar a alteração e submeter o texto são três atos distintos.
 - **Nada de etapa obrigatória.** Uma pergunta pontual recebe uma resposta pontual. Projeto, registro e parecer só entram quando o trabalho pede.
-- **Prosa revisada.** Todo texto entregue passa por uma fase final de prosa, feita pela skill [`humanizer`](https://github.com/spirla/humanize).
+- **Prosa revisada.** Todo texto entregue passa por uma fase final de prosa, feita pela skill [`humanizer`](https://github.com/spirla/humanizar-digilex).
 
 ## O que você precisa
 
 - Um dos assistentes: Claude Code, Codex, Antigravity ou Cursor.
 - Python 3.9 ou mais novo, para as verificações mecânicas do plugin.
-- A skill [`humanizer`](https://github.com/spirla/humanize) instalada no mesmo assistente.
+- A skill [`humanizer`](https://github.com/spirla/humanizar-digilex) instalada no mesmo assistente.
 - Opcionais: Zotero, para a bibliografia e as citações no Word, e o conector do Consensus, para busca em artigos revisados por pares.
 
 ## Instalação
@@ -45,10 +45,10 @@ Você pede em linguagem natural; o assistente escolhe a skill. Também dá para 
 ### Claude Code
 
 ```text
-/plugin marketplace add spirla/academic-research-br
-/plugin install academic-research-br@academic-research-br
-/plugin marketplace add spirla/humanize
-/plugin install humanizer@humanizer
+/plugin marketplace add spirla/academico-digilex
+/plugin install academico-digilex@academico-digilex
+/plugin marketplace add spirla/humanizar-digilex
+/plugin install humanizar-digilex@humanizar-digilex
 ```
 
 Abra uma conversa nova depois de instalar.
@@ -58,8 +58,8 @@ Abra uma conversa nova depois de instalar.
 Cada assistente recebe um pacote próprio, gerado a partir deste repositório:
 
 ```bash
-git clone https://github.com/spirla/academic-research-br.git
-cd academic-research-br
+git clone https://github.com/spirla/academico-digilex.git
+cd academico-digilex
 python3 scripts/build_distribution.py --output-dir ~/academic-research-dist
 ```
 
@@ -127,7 +127,7 @@ Manuscritos, fontes, biblioteca do Zotero, cadastro de viagem e credenciais não
 No Claude Code:
 
 ```text
-/plugin marketplace update academic-research-br
+/plugin marketplace update academico-digilex
 ```
 
 Nos demais, gere o pacote de novo e reinstale. Abra uma conversa nova depois de atualizar; as suas orientações ficam na sua pasta e não são tocadas.

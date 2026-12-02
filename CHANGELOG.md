@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.0 — 2026-12-02
+
+- O plugin passa a se chamar `academico-digilex`, no manifesto de cada ambiente, no marketplace e no repositório (`spirla/academico-digilex`). Os agentes do Claude Code passam a `academico-digilex:executor` e `academico-digilex:advisor`.
+- As skills mantêm os nomes `academico-*`, e o auxiliar Python continua `academic_research`. Quem tinha `academic-research-br` instalado remove o antigo e instala o novo.
+
 ## 3.3.0 — 2026-12-02
 
 - Licença própria: MIT com uso não comercial, em `LICENSE`, que acompanha os pacotes.
@@ -38,7 +43,7 @@
 
 Execução em temporário fora do vault/OneDrive no macOS e Windows; entrega somente dos produtos finais e limpeza dos registros e intermediários ao concluir.
 
-Histórico geral das versões do plugin `academic-research-br`. Cada entrada registra o que mudou para quem usa o plugin; detalhes de implementação ficam no histórico do Git.
+Histórico geral das versões do plugin `academico-digilex` (até a 3.3.0, `academic-research-br`). Cada entrada registra o que mudou para quem usa o plugin; detalhes de implementação ficam no histórico do Git.
 
 ## 2.0.0 — 16/10/2026
 

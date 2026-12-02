@@ -1,15 +1,15 @@
 {
-  "name": "academic-research-br",
+  "name": "academico-digilex",
   "owner": {
-    "name": "Academic Research BR"
+    "name": "Acadêmico Digilex"
   },
   "description": "Skills de pesquisa e escrita acadêmica em Direito, com fontes rastreáveis e autoria do pesquisador.",
   "plugins": [
     {
-      "name": "academic-research-br",
+      "name": "academico-digilex",
       "source": "./",
       "description": "Pesquisa e escrita acadêmica com participação contínua do pesquisador, bibliografia PT/EN e revisão adversarial.",
-      "version": "3.3.0"
+      "version": "3.4.0"
     }
   ]
 }

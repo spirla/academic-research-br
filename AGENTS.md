@@ -1,4 +1,4 @@
-# Academic Research BR
+# Acadêmico Digilex
 
 Projeto privado de pesquisa e escrita acadêmica do pesquisador. README.md dá o mapa; a especificação, o plano vigente e o ticket se abrem quando a tarefa depender deles.
 

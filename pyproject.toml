@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "academic-research"
-version = "3.3.0"
+version = "3.4.0"
 license = { file = "LICENSE" }
 description = "Registros locais para o percurso acadêmico com participação humana."
 requires-python = ">=3.9"
