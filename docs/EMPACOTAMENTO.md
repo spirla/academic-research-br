@@ -1,10 +1,10 @@
 # Empacotamento local do plugin
 
-## Estado da versão 3.5.0
+## Estado da versão 3.5.1
 
-A versão 3.5.0 oferece três distribuições isoladas: Codex, Claude Code e Antigravity. O núcleo acadêmico, as 14 skills e o auxiliar Python são comuns; cada artefato recebe apenas seu manifesto e seu adaptador em `references/harness.md`, e o alvo `claude` recebe também os agentes `agents/executor.md` (`high`) e `agents/advisor.md` (`high`, somente leitura), declarados em `targets.claude.host_files` do inventário. O manifesto do Cursor acompanha a versão do pacote.
+A versão 3.5.1 oferece três distribuições isoladas: Codex, Claude Code e Antigravity. O núcleo acadêmico, as 14 skills e o auxiliar Python são comuns; cada artefato recebe apenas seu manifesto e seu adaptador em `references/harness.md`, e o alvo `claude` recebe também os agentes `agents/executor.md` (`high`) e `agents/advisor.md` (`high`, somente leitura), declarados em `targets.claude.host_files` do inventário. O manifesto do Cursor acompanha a versão do pacote.
 
-O inventário acompanha `gates-escrita-v2.4.json`, `references/fase-final-de-prosa.md` e `references/revisao-de-ficha.md` da skill de fichamento: são 118 arquivos hasheados no destino `codex`, 117 no `claude` e 115 no `antigravity`, mais o recibo. Os hashes pertencem aos recibos de cada construção; não se declara instalação nem compatibilidade nativa de host.
+O inventário acompanha `gates-escrita-v2.4.json`, `references/fase-final-de-prosa.md` e `references/revisao-de-ficha.md` da skill de fichamento: são 119 arquivos hasheados no destino `codex`, 118 no `claude` e 116 no `antigravity`, mais o recibo. Os hashes pertencem aos recibos de cada construção; não se declara instalação nem compatibilidade nativa de host.
 
 ## Construção isolada
 

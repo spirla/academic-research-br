@@ -61,7 +61,7 @@ uv run --with pymupdf --with python-docx --with python-pptx skills/enfam-organiz
 
 O script grava, ao lado de cada PDF, DOCX ou PPTX, uma nota de mesmo nome com as propriedades (disciplina, aula, tipo de material), a ligação ao arquivo original e ao guia, e o texto integral com marca de página ou de slide. Página escaneada passa por OCR quando `pdftoppm` e `tesseract` estão instalados, e a nota avisa que o texto veio de OCR. Nota que já existe não é reescrita. Ao fim, ele refaz a seção "Notas dos materiais" do guia, que serve de índice.
 
-Rode-o de novo sempre que entrar material novo.
+Rode-o de novo sempre que entrar material novo, e em seguida o das ligações entre as disciplinas.
 
 ## Resumo de cada nota
 
@@ -91,6 +91,20 @@ O guia é a primeira coisa que o pesquisador abre. Escreva-o a partir do que o a
 
 Prazo e data vão com o dia e o mês por extenso ou em número, nunca "semana que vem".
 
+## Ligar as disciplinas
+
+Cada nota de material aponta só para o guia da própria disciplina. Sem ponte, as disciplinas ficam como ilhas na busca por ligações e no grafo. Com os guias escritos, rode na pasta do curso, a que contém as pastas das disciplinas:
+
+```sh
+python3 skills/enfam-organizar/scripts/ligar_disciplinas.py "<pasta do curso>"
+```
+
+O script grava em cada guia, abaixo do título, a linha que aponta para o índice do curso e para os guias das outras disciplinas, e a refaz quando entra disciplina nova. Depois confere o conjunto e lista o que impede as ligações: link sem destino, nota sem link de entrada, nota sem propriedades, guia que o índice do curso não cita e arquivo com nome quebrado, como extensão seguida de data ou acentuação decomposta. O índice é a nota `moc-*.md` da pasta do curso; outra nota entra por `--indice`.
+
+Resolva cada pendência e rode de novo até sair "sem pendências". Nota escrita pelo pesquisador, como anotação de aula, ganha uma linha no guia da disciplina; em link antigo dela troque só o destino, sem tocar no texto. Fica como está, e vai dito na entrega, o link para nota que mora fora da pasta do curso e a ficha privada que o pesquisador não quer ligada.
+
+A ligação de conteúdo vem do material. Quando a mesma obra ou o mesmo autor aparece em mais de uma disciplina, registre no guia de cada uma, em "Ligações com outras disciplinas", o link para a nota do material da outra, com o autor e o título como estão nos arquivos. Relação temática entre disciplinas é juízo do pesquisador e entra a pedido dele.
+
 ## Conferir e entregar
 
-Confira que cada recurso do curso tem arquivo ou linha no guia, que os arquivos abrem e que os nomes seguem a tabela. Atualize o índice do curso do pesquisador com a disciplina. Entregue, por disciplina, quantos arquivos foram guardados, as leituras não obtidas e os prazos em aberto.
+Confira que cada recurso do curso tem arquivo ou linha no guia, que os arquivos abrem e que os nomes seguem a tabela. Atualize o índice do curso do pesquisador com a disciplina e confirme que a conferência das ligações terminou sem pendências, ou diga quais ficaram e por quê. Entregue, por disciplina, quantos arquivos foram guardados, as leituras não obtidas e os prazos em aberto.

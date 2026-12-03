@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.5.1 — 2026-12-03
+
+- `enfam-organizar`: nova etapa que liga as disciplinas do curso. O script `ligar_disciplinas.py` grava em cada guia a linha para o índice do curso e para os outros guias e confere o catálogo: link sem destino, nota sem link de entrada, nota sem propriedades, guia fora do índice e arquivo com nome quebrado. Obra ou autor presente em mais de uma disciplina passa a ser registrado nos dois guias.
+
 ## 3.5.0 — 2026-12-03
 
 - As skills perdem o prefixo `academico-`, que repetia o nome do plugin no menu (`academico-digilex:academico-revisao`). Passam a `analise`, `argumento`, `bibliografia`, `debate`, `enfam-organizar`, `escrita`, `fichamento`, `formatacao-abnt`, `grilling`, `passagens-enfam`, `projeto`, `revisao` e `roast`.

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "plugin_version": "3.5.0",
+  "plugin_version": "3.5.1",
   "inventory_state": "isolated_build_verified",
   "observed_on": "2026-10-16",
   "observed_git_head": "76cf8aa563f315d11b6cbabe258a632db1b4d128",
@@ -170,6 +170,7 @@
     "enfam-organizar": [
       "skills/enfam-organizar/SKILL.md",
       "skills/enfam-organizar/agents/openai.yaml",
+      "skills/enfam-organizar/scripts/ligar_disciplinas.py",
       "skills/enfam-organizar/scripts/notas_dos_materiais.py"
     ]
   },
@@ -330,9 +331,9 @@
     "hashes_record": "distribution-receipt.json gerado por destino",
     "scope": "Conferência de composição e hashes locais; instalação verificada separadamente por host.",
     "listed_files": {
-      "codex": 118,
-      "claude": 117,
-      "antigravity": 115
+      "codex": 119,
+      "claude": 118,
+      "antigravity": 116
     }
   },
   "observed_worktree_state": "model_route_1_2_0_before_commit",
