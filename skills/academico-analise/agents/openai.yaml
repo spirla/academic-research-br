@@ -1,5 +1,0 @@
-interface:
-  display_name: "Análise acadêmica"
-  short_description: "Coordena análises rastreáveis e proporcionais"
-  default_prompt: "Use $academico-analise para examinar estes dados conforme o desenho e preservar a trilha dos resultados."
-

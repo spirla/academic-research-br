@@ -10,20 +10,20 @@ Você pede em linguagem natural; o assistente escolhe a skill. Também dá para 
 
 | Skill | Use quando |
 |---|---|
-| `academico-configurar` | É a primeira instalação, você mudou de instituição, de pasta ou de máquina, ou vai começar uma disciplina ou um trabalho. Registra seus dados e monta o segundo cérebro da formação acadêmica. |
-| `academico-projeto` | Vai abrir ou retomar um estudo. Organiza o projeto e encaminha cada entrega à skill certa. |
-| `academico-grilling` | Há uma decisão sua ainda aberta sobre ideia, recorte ou argumento. Faz uma pergunta relevante por vez, com recomendação. |
-| `academico-bibliografia` | Precisa descobrir, selecionar ou obter literatura. Pesquisa em várias bases, segue citações e integra com o Zotero. |
-| `academico-fichamento` | Vai fichar uma obra. Lê a obra inteira, seleciona passagens literais na ordem do autor, comenta, confere tudo numa segunda leitura e só então sintetiza. |
-| `academico-argumento` | Quer montar ou revisar a contribuição do trabalho: afirmações, apoio, contrapontos e roteiro. |
-| `academico-analise` | Tem dados ou passagens para analisar, de forma quantitativa, qualitativa ou mista. |
-| `academico-debate` | Quer confrontar posições ou fontes, com as melhores objeções e respostas de cada lado. |
-| `academico-escrita` | Vai redigir, editar a linguagem ou traduzir texto acadêmico. |
-| `academico-roast` | Quer um parecer adversarial do manuscrito, em contexto independente e somente leitura. |
-| `academico-revisao` | Recebeu um parecer e quer aplicar as alterações que autorizou, com conferência da versão resultante. |
-| `academico-formatacao-abnt` | Precisa do Word no padrão da ENFAM e da ABNT. |
-| `academico-enfam-organizar` | É aluno da ENFAM e quer todo o material das disciplinas organizado. Entra no ambiente virtual com a sua sessão, baixa planos, slides e textos de cada matéria, busca as leituras citadas no plano de aulas e escreve o guia da disciplina. |
-| `academico-passagens-enfam` | É aluno da ENFAM e quer pesquisar voos e preencher os formulários de passagens e diárias. O envio é sempre seu. |
+| `configurar-academico` | É a primeira instalação, você mudou de instituição, de pasta ou de máquina, ou vai começar uma disciplina ou um trabalho. Registra seus dados e monta o segundo cérebro da formação acadêmica. |
+| `projeto` | Vai abrir ou retomar um estudo. Organiza o projeto e encaminha cada entrega à skill certa. |
+| `grilling` | Há uma decisão sua ainda aberta sobre ideia, recorte ou argumento. Faz uma pergunta relevante por vez, com recomendação. |
+| `bibliografia` | Precisa descobrir, selecionar ou obter literatura. Pesquisa em várias bases, segue citações e integra com o Zotero. |
+| `fichamento` | Vai fichar uma obra. Lê a obra inteira, seleciona passagens literais na ordem do autor, comenta, confere tudo numa segunda leitura e só então sintetiza. |
+| `argumento` | Quer montar ou revisar a contribuição do trabalho: afirmações, apoio, contrapontos e roteiro. |
+| `analise` | Tem dados ou passagens para analisar, de forma quantitativa, qualitativa ou mista. |
+| `debate` | Quer confrontar posições ou fontes, com as melhores objeções e respostas de cada lado. |
+| `escrita` | Vai redigir, editar a linguagem ou traduzir texto acadêmico. |
+| `roast` | Quer um parecer adversarial do manuscrito, em contexto independente e somente leitura. |
+| `revisao` | Recebeu um parecer e quer aplicar as alterações que autorizou, com conferência da versão resultante. |
+| `formatacao-abnt` | Precisa do Word no padrão da ENFAM e da ABNT. |
+| `enfam-organizar` | É aluno da ENFAM e quer todo o material das disciplinas organizado. Entra no ambiente virtual com a sua sessão, baixa planos, slides e textos de cada matéria, busca as leituras citadas no plano de aulas e escreve o guia da disciplina. |
+| `passagens-enfam` | É aluno da ENFAM e quer pesquisar voos e preencher os formulários de passagens e diárias. O envio é sempre seu. |
 
 ## O que ele garante
 
@@ -73,7 +73,7 @@ Peça a configuração:
 
 > Configure o plugin acadêmico para mim.
 
-A skill `academico-configurar` descobre sozinha o que a máquina mostra e pergunta só o resto, uma pergunta por vez:
+A skill `configurar-academico` descobre sozinha o que a máquina mostra e pergunta só o resto, uma pergunta por vez:
 
 1. **Seus dados**: nome completo, cargo, instituição, programa e curso.
 2. **Suas pastas**: onde ficam as notas, onde ficam os trabalhos em produção e onde rodam os arquivos temporários. Trabalho em produção e temporário ficam fora de pasta sincronizada com a nuvem.

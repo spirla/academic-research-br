@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Callable
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-PROFILES = PROJECT_ROOT / "skills" / "academico-formatacao-abnt" / "references" / "perfis-abnt-v1.json"
+PROFILES = PROJECT_ROOT / "skills" / "formatacao-abnt" / "references" / "perfis-abnt-v1.json"
 
 CONFORME = """# CONFIANÇA E COOPERAÇÃO JUDICIÁRIA: UM ESTUDO SINTÉTICO
 

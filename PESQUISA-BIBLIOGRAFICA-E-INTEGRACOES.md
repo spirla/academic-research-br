@@ -71,13 +71,13 @@ O coordenador acadêmico mantém a pergunta, o plano de análise e a responsabil
 | Skill ou capacidade | Uso no estudo | Condição para integrar o resultado |
 |---|---|---|
 | dev-skills-ai-data-agents:ingest | Converter documentos em texto estruturado para leitura | Preservar original, hierarquia, tabelas e diagnóstico de extração |
-| academico-fichamento, proposta do plugin próprio | Ler um artigo e relacionar ideias e evidências | Conferir passagens e distinguir estrutura válida de apoio semântico; não exigir o pacote acadêmico desinstalado |
+| fichamento, proposta do plugin próprio | Ler um artigo e relacionar ideias e evidências | Conferir passagens e distinguir estrutura válida de apoio semântico; não exigir o pacote acadêmico desinstalado |
 | data-analytics:analyze-data-quality | Investigar ausências, duplicatas, granularidade, inconsistências e cruzamentos | Retornar achados e efeitos na análise sem excluir observações silenciosamente |
 | data-analytics:jupyter-notebooks | Executar análise inspecionável e reproduzível | Notebook executado em ordem, entradas identificadas, parâmetros e ambiente registrados |
 | data-analytics:validate-data | Conferir método, cálculos, fontes, visualizações e conclusões | Na revisão acadêmica, receber escopo explícito de somente leitura e parecer |
 | data-analytics:visualize-data | Preparar gráficos e figuras a partir de resultados | Valores, escalas, unidades, população e incerteza coerentes com a análise |
 | Plugin de planilhas disponível | Organizar matriz bibliográfica, extrações e tabelas conferíveis | Fórmulas, unidades e dados de origem preservados; não duplicar o cadastro canônico |
-| academico-roast, proposta do plugin próprio | Aplicar lentes e objeções acadêmicas pertinentes ao encerramento | Respeitar roast leal, ausência de quota, somente leitura e decisão final do pesquisador |
+| roast, proposta do plugin próprio | Aplicar lentes e objeções acadêmicas pertinentes ao encerramento | Respeitar roast leal, ausência de quota, somente leitura e decisão final do pesquisador |
 
 Data Analytics contém procedimentos originalmente orientados também a produtos e negócios. Usar os especialistas pertinentes, sem transformar hipótese científica em KPI ou impor um dashboard ao artigo. Uma análise estatística exige pergunta, desenho, unidade de observação, variáveis, pressupostos e plano adequados; a disponibilidade de um notebook não decide esses elementos.
 

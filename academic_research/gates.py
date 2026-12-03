@@ -66,7 +66,7 @@ def canonical_rules_path() -> Path:
     return (
         Path(__file__).resolve().parents[1]
         / "skills"
-        / "academico-escrita"
+        / "escrita"
         / "references"
         / "gates-escrita-v2.4.json"
     )

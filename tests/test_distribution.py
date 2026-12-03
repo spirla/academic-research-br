@@ -114,13 +114,13 @@ def test_distribution_has_inventoried_skills_valid_links_and_runtime_updates(tmp
     for target in ("codex", "claude", "antigravity"):
         package = output / target / PACKAGE_NAME
         assert {path.name for path in (package / "skills").iterdir() if (path / "SKILL.md").is_file()} == EXPECTED_SKILLS
-        assert (package / "skills/academico-passagens-enfam/SKILL.md").is_file()
+        assert (package / "skills/passagens-enfam/SKILL.md").is_file()
         assert (package / "academic_research/orchestration.py").is_file()
-        assert (package / "skills/academico-escrita/references/gates-escrita-v2.4.json").is_file()
-        assert (package / "skills/academico-escrita/references/gates-escrita-v2.3.json").is_file()
+        assert (package / "skills/escrita/references/gates-escrita-v2.4.json").is_file()
+        assert (package / "skills/escrita/references/gates-escrita-v2.3.json").is_file()
         assert (package / "references/fase-final-de-prosa.md").is_file()
-        assert (package / "skills/academico-escrita/references/gates-escrita-v2.2.json").is_file()
-        assert (package / "skills/academico-fichamento/references/exportacao-word-zotero.md").is_file()
+        assert (package / "skills/escrita/references/gates-escrita-v2.2.json").is_file()
+        assert (package / "skills/fichamento/references/exportacao-word-zotero.md").is_file()
 
         for markdown in [*(package / "skills").rglob("*.md"), *(package / "references").rglob("*.md")]:
             for link in load_builder().relative_markdown_links(markdown.read_text(encoding="utf-8")):

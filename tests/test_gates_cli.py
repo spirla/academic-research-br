@@ -743,7 +743,7 @@ def test_texto_afirmativo_passa_sem_candidatos(tmp_path: Path) -> None:
     assert report["findings"] == []
 
 
-REFERENCES = PROJECT_ROOT / "skills" / "academico-escrita" / "references"
+REFERENCES = PROJECT_ROOT / "skills" / "escrita" / "references"
 
 
 def load_reference(name: str) -> dict[str, Any]:
@@ -806,7 +806,7 @@ def test_hash_da_regua_registrado_no_conjunto_vigente_confere_com_o_arquivo() ->
         if item["source_id"] == "academico-prosa-academica"
     )
     regua = REFERENCES / "prosa-academica.md"
-    assert source["logical_path"] == "skills/academico-escrita/references/prosa-academica.md"
+    assert source["logical_path"] == "skills/escrita/references/prosa-academica.md"
     assert source["sha256_at_import"] == hashlib.sha256(regua.read_bytes()).hexdigest()
 
 

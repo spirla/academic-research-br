@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-SCRIPT = Path(__file__).resolve().parents[1] / "skills/academico-enfam-organizar/scripts/notas_dos_materiais.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "skills/enfam-organizar/scripts/notas_dos_materiais.py"
 
 
 def carregar():

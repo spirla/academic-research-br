@@ -1,4 +1,0 @@
-interface:
-  display_name: "Bibliografia acadêmica"
-  short_description: "Busca, prioriza e adquire fontes rastreáveis"
-  default_prompt: "Use $academico-bibliografia para buscar, priorizar ou adquirir fontes deste estudo com rastreabilidade."

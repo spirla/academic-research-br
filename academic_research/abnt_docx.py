@@ -27,7 +27,7 @@ from xml.sax.saxutils import escape
 SCHEMA_VERSION = 2
 PLUGIN_ROOT = Path(__file__).resolve().parents[1]
 PROFILES_PATH = (
-    PLUGIN_ROOT / "skills" / "academico-formatacao-abnt" / "references" / "perfis-abnt-v1.json"
+    PLUGIN_ROOT / "skills" / "formatacao-abnt" / "references" / "perfis-abnt-v1.json"
 )
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 R_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"

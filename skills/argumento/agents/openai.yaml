@@ -1,0 +1,4 @@
+interface:
+  display_name: "Argumento acadêmico"
+  short_description: "Mapa argumentativo e roteiro a partir dos fichamentos"
+  default_prompt: "Use $argumento para testar esta contribuição e produzir um roteiro argumentativo proporcional às fontes."

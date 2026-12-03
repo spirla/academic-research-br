@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "plugin_version": "3.4.0",
+  "plugin_version": "3.5.0",
   "inventory_state": "isolated_build_verified",
   "observed_on": "2026-10-16",
   "observed_git_head": "76cf8aa563f315d11b6cbabe258a632db1b4d128",
@@ -81,121 +81,121 @@
     }
   },
   "skills": {
-    "academico-projeto": [
-      "skills/academico-projeto/SKILL.md",
-      "skills/academico-projeto/agents/openai.yaml",
-      "skills/academico-projeto/references/auditoria-final.md",
-      "skills/academico-projeto/references/percurso-integrado.md",
-      "skills/academico-projeto/references/registro-e-cli.md",
-      "skills/academico-projeto/references/repositorio-artigo.md"
+    "projeto": [
+      "skills/projeto/SKILL.md",
+      "skills/projeto/agents/openai.yaml",
+      "skills/projeto/references/auditoria-final.md",
+      "skills/projeto/references/percurso-integrado.md",
+      "skills/projeto/references/registro-e-cli.md",
+      "skills/projeto/references/repositorio-artigo.md"
     ],
-    "academico-grilling": [
-      "skills/academico-grilling/SKILL.md",
-      "skills/academico-grilling/agents/openai.yaml",
-      "skills/academico-grilling/references/discussao-e-cli.md"
+    "grilling": [
+      "skills/grilling/SKILL.md",
+      "skills/grilling/agents/openai.yaml",
+      "skills/grilling/references/discussao-e-cli.md"
     ],
-    "academico-debate": [
-      "skills/academico-debate/SKILL.md",
-      "skills/academico-debate/agents/openai.yaml"
+    "debate": [
+      "skills/debate/SKILL.md",
+      "skills/debate/agents/openai.yaml"
     ],
-    "academico-bibliografia": [
-      "skills/academico-bibliografia/SKILL.md",
-      "skills/academico-bibliografia/agents/openai.yaml",
-      "skills/academico-bibliografia/references/aquisicao-zotero.md",
-      "skills/academico-bibliografia/references/federacao-ranking-consensus.md",
-      "skills/academico-bibliografia/references/registro-bibliografia.md",
-      "skills/academico-bibliografia/references/snowball-uma-camada.md"
+    "bibliografia": [
+      "skills/bibliografia/SKILL.md",
+      "skills/bibliografia/agents/openai.yaml",
+      "skills/bibliografia/references/aquisicao-zotero.md",
+      "skills/bibliografia/references/federacao-ranking-consensus.md",
+      "skills/bibliografia/references/registro-bibliografia.md",
+      "skills/bibliografia/references/snowball-uma-camada.md"
     ],
-    "academico-fichamento": [
-      "skills/academico-fichamento/SKILL.md",
-      "skills/academico-fichamento/agents/openai.yaml",
-      "skills/academico-fichamento/references/arquivo-e-gates.md",
-      "skills/academico-fichamento/references/cabecalho.exemplo.json",
-      "skills/academico-fichamento/references/corpus-pdf-md.md",
-      "skills/academico-fichamento/references/exemplo.md",
-      "skills/academico-fichamento/references/exportacao-word-zotero.md",
-      "skills/academico-fichamento/references/fontes-e-cli.md",
-      "skills/academico-fichamento/references/revisao-de-ficha.md",
-      "skills/academico-fichamento/references/leitura-e-selecao.md"
+    "fichamento": [
+      "skills/fichamento/SKILL.md",
+      "skills/fichamento/agents/openai.yaml",
+      "skills/fichamento/references/arquivo-e-gates.md",
+      "skills/fichamento/references/cabecalho.exemplo.json",
+      "skills/fichamento/references/corpus-pdf-md.md",
+      "skills/fichamento/references/exemplo.md",
+      "skills/fichamento/references/exportacao-word-zotero.md",
+      "skills/fichamento/references/fontes-e-cli.md",
+      "skills/fichamento/references/revisao-de-ficha.md",
+      "skills/fichamento/references/leitura-e-selecao.md"
     ],
-    "academico-argumento": [
-      "skills/academico-argumento/SKILL.md",
-      "skills/academico-argumento/agents/openai.yaml",
-      "skills/academico-argumento/references/mapa-e-cli.md"
+    "argumento": [
+      "skills/argumento/SKILL.md",
+      "skills/argumento/agents/openai.yaml",
+      "skills/argumento/references/mapa-e-cli.md"
     ],
-    "academico-analise": [
-      "skills/academico-analise/SKILL.md",
-      "skills/academico-analise/agents/openai.yaml",
-      "skills/academico-analise/references/analise-e-cli.md"
+    "analise": [
+      "skills/analise/SKILL.md",
+      "skills/analise/agents/openai.yaml",
+      "skills/analise/references/analise-e-cli.md"
     ],
-    "academico-escrita": [
-      "skills/academico-escrita/SKILL.md",
-      "skills/academico-escrita/agents/openai.yaml",
-      "skills/academico-escrita/references/escrita-e-cli.md",
-      "skills/academico-escrita/references/gates-escrita-v1.json",
-      "skills/academico-escrita/references/gates-escrita-v2.json",
-      "skills/academico-escrita/references/gates-escrita-v2.1.json",
-      "skills/academico-escrita/references/gates-escrita-v2.2.json",
-      "skills/academico-escrita/references/gates-escrita-v2.3.json",
-      "skills/academico-escrita/references/gates-escrita-v2.4.json",
-      "skills/academico-escrita/references/gates-escrita.md",
-      "skills/academico-escrita/references/prosa-academica.md"
+    "escrita": [
+      "skills/escrita/SKILL.md",
+      "skills/escrita/agents/openai.yaml",
+      "skills/escrita/references/escrita-e-cli.md",
+      "skills/escrita/references/gates-escrita-v1.json",
+      "skills/escrita/references/gates-escrita-v2.json",
+      "skills/escrita/references/gates-escrita-v2.1.json",
+      "skills/escrita/references/gates-escrita-v2.2.json",
+      "skills/escrita/references/gates-escrita-v2.3.json",
+      "skills/escrita/references/gates-escrita-v2.4.json",
+      "skills/escrita/references/gates-escrita.md",
+      "skills/escrita/references/prosa-academica.md"
     ],
-    "academico-roast": [
-      "skills/academico-roast/SKILL.md",
-      "skills/academico-roast/references/parecer-e-cli.md"
+    "roast": [
+      "skills/roast/SKILL.md",
+      "skills/roast/references/parecer-e-cli.md"
     ],
-    "academico-revisao": [
-      "skills/academico-revisao/SKILL.md",
-      "skills/academico-revisao/references/auditoria-e-cli.md",
-      "skills/academico-revisao/references/decisoes-e-cli.md",
-      "skills/academico-revisao/references/gates-escrita.md"
+    "revisao": [
+      "skills/revisao/SKILL.md",
+      "skills/revisao/references/auditoria-e-cli.md",
+      "skills/revisao/references/decisoes-e-cli.md",
+      "skills/revisao/references/gates-escrita.md"
     ],
-    "academico-formatacao-abnt": [
-      "skills/academico-formatacao-abnt/SKILL.md",
-      "skills/academico-formatacao-abnt/agents/openai.yaml",
-      "skills/academico-formatacao-abnt/references/conferencia-docx-e-cli.md",
-      "skills/academico-formatacao-abnt/references/normas-e-regras.md",
-      "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
-      "skills/academico-formatacao-abnt/references/roteiro-leitura-manual.md"
+    "formatacao-abnt": [
+      "skills/formatacao-abnt/SKILL.md",
+      "skills/formatacao-abnt/agents/openai.yaml",
+      "skills/formatacao-abnt/references/conferencia-docx-e-cli.md",
+      "skills/formatacao-abnt/references/normas-e-regras.md",
+      "skills/formatacao-abnt/references/perfis-abnt-v1.json",
+      "skills/formatacao-abnt/references/roteiro-leitura-manual.md"
     ],
-    "academico-passagens-enfam": [
-      "skills/academico-passagens-enfam/SKILL.md",
-      "skills/academico-passagens-enfam/agents/openai.yaml"
+    "passagens-enfam": [
+      "skills/passagens-enfam/SKILL.md",
+      "skills/passagens-enfam/agents/openai.yaml"
     ],
-    "academico-configurar": [
-      "skills/academico-configurar/SKILL.md",
-      "skills/academico-configurar/agents/openai.yaml"
+    "configurar-academico": [
+      "skills/configurar-academico/SKILL.md",
+      "skills/configurar-academico/agents/openai.yaml"
     ],
-    "academico-enfam-organizar": [
-      "skills/academico-enfam-organizar/SKILL.md",
-      "skills/academico-enfam-organizar/agents/openai.yaml",
-      "skills/academico-enfam-organizar/scripts/notas_dos_materiais.py"
+    "enfam-organizar": [
+      "skills/enfam-organizar/SKILL.md",
+      "skills/enfam-organizar/agents/openai.yaml",
+      "skills/enfam-organizar/scripts/notas_dos_materiais.py"
     ]
   },
   "writing_gates": {
-    "operational_ruleset": "skills/academico-escrita/references/gates-escrita-v2.4.json",
+    "operational_ruleset": "skills/escrita/references/gates-escrita-v2.4.json",
     "operational_ruleset_version": "2.4.0",
-    "operational_reading_reference": "skills/academico-escrita/references/prosa-academica.md",
+    "operational_reading_reference": "skills/escrita/references/prosa-academica.md",
     "historical_rulesets_not_read_by_runtime": [
       {
-        "path": "skills/academico-escrita/references/gates-escrita-v1.json",
+        "path": "skills/escrita/references/gates-escrita-v1.json",
         "version": "1.0.2"
       },
       {
-        "path": "skills/academico-escrita/references/gates-escrita-v2.json",
+        "path": "skills/escrita/references/gates-escrita-v2.json",
         "version": "2.0.0"
       },
       {
-        "path": "skills/academico-escrita/references/gates-escrita-v2.1.json",
+        "path": "skills/escrita/references/gates-escrita-v2.1.json",
         "version": "2.1.0"
       },
       {
-        "path": "skills/academico-escrita/references/gates-escrita-v2.2.json",
+        "path": "skills/escrita/references/gates-escrita-v2.2.json",
         "version": "2.2.0"
       },
       {
-        "path": "skills/academico-escrita/references/gates-escrita-v2.3.json",
+        "path": "skills/escrita/references/gates-escrita-v2.3.json",
         "version": "2.3.0"
       }
     ],
@@ -342,7 +342,7 @@
     "skills": 10,
     "newly_accounted_in_this_reconciliation": [
       "MANUAL-DO-PESQUISADOR.md",
-      "skills/academico-projeto/references/percurso-integrado.md",
+      "skills/projeto/references/percurso-integrado.md",
       "examples/corpus/consensus-exclusive-e-versao.md"
     ],
     "already_accounted_integrated_example": "examples/integrated/run_demo.py",
@@ -352,9 +352,9 @@
     "amended_on": "2026-09-16",
     "listed_files": 80,
     "newly_accounted": [
-      "skills/academico-escrita/references/gates-escrita-v2.json",
-      "skills/academico-escrita/references/gates-escrita-v2.1.json",
-      "skills/academico-escrita/references/prosa-academica.md"
+      "skills/escrita/references/gates-escrita-v2.json",
+      "skills/escrita/references/gates-escrita-v2.1.json",
+      "skills/escrita/references/prosa-academica.md"
     ],
     "hashes_status": "reconciled_in_release_1_0_0",
     "claim_limit": "Aditamento documental sem nova cópia isolada nem novo registro de hashes."
@@ -362,26 +362,26 @@
   "second_amendment_record": {
     "amended_on": "2026-09-16",
     "listed_files": 84,
-    "reason": "Consolidação da skill de fichamento simples do plugin academic-research em academico-fichamento, como fichamento principal de reconstrução do texto do autor.",
+    "reason": "Consolidação da skill de fichamento simples do plugin academic-research em fichamento, como fichamento principal de reconstrução do texto do autor.",
     "newly_accounted": [
       "academic_research/fichamento.py",
-      "skills/academico-fichamento/references/arquivo-e-gates.md",
-      "skills/academico-fichamento/references/cabecalho.exemplo.json",
-      "skills/academico-fichamento/references/exemplo.md"
+      "skills/fichamento/references/arquivo-e-gates.md",
+      "skills/fichamento/references/cabecalho.exemplo.json",
+      "skills/fichamento/references/exemplo.md"
     ],
     "modified_distributable_files": [
       "academic_research/__main__.py",
       "academic_research/sources.py",
       "academic_research/writing.py",
-      "skills/academico-fichamento/SKILL.md",
-      "skills/academico-fichamento/agents/openai.yaml",
-      "skills/academico-fichamento/references/fontes-e-cli.md",
-      "skills/academico-argumento/SKILL.md",
-      "skills/academico-argumento/references/mapa-e-cli.md",
-      "skills/academico-escrita/SKILL.md",
-      "skills/academico-escrita/references/escrita-e-cli.md",
-      "skills/academico-projeto/SKILL.md",
-      "skills/academico-projeto/references/percurso-integrado.md",
+      "skills/fichamento/SKILL.md",
+      "skills/fichamento/agents/openai.yaml",
+      "skills/fichamento/references/fontes-e-cli.md",
+      "skills/argumento/SKILL.md",
+      "skills/argumento/references/mapa-e-cli.md",
+      "skills/escrita/SKILL.md",
+      "skills/escrita/references/escrita-e-cli.md",
+      "skills/projeto/SKILL.md",
+      "skills/projeto/references/percurso-integrado.md",
       "README.md",
       "MANUAL-DO-PESQUISADOR.md",
       "docs/EMPACOTAMENTO.md",
@@ -390,13 +390,13 @@
     ],
     "not_accounted_present_in_copy": [
       "academic_research/abnt_docx.py",
-      "skills/academico-formatacao-abnt/"
+      "skills/formatacao-abnt/"
     ],
     "hashes_status": "reconciled_in_release_1_0_0",
     "claim_limit": "Aditamento sem nova cópia isolada nem novo registro de hashes. O congelamento de 13/09/2026 fica no repositório-fonte, fora desta cópia; nenhum hash congelado foi editado."
   },
   "abnt_formatting_rules": {
-    "operational_ruleset": "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
+    "operational_ruleset": "skills/formatacao-abnt/references/perfis-abnt-v1.json",
     "operational_ruleset_version": "3.0.0",
     "profiles": [
       "enfam-rejub",
@@ -409,15 +409,15 @@
     "amended_on": "2026-09-16",
     "listed_files": 91,
     "skills": 11,
-    "reason": "Inventário da skill academico-formatacao-abnt e do módulo abnt_docx.py. O ruleset passou a 3.0.0 no mesmo dia: padrão único ENFAM, perfis enfam-rejub, enfam-coletanea e enfam-dissertacao, NBR aplicadas pela remissão dos documentos ENFAM.",
+    "reason": "Inventário da skill formatacao-abnt e do módulo abnt_docx.py. O ruleset passou a 3.0.0 no mesmo dia: padrão único ENFAM, perfis enfam-rejub, enfam-coletanea e enfam-dissertacao, NBR aplicadas pela remissão dos documentos ENFAM.",
     "newly_accounted": [
       "academic_research/abnt_docx.py",
-      "skills/academico-formatacao-abnt/SKILL.md",
-      "skills/academico-formatacao-abnt/agents/openai.yaml",
-      "skills/academico-formatacao-abnt/references/conferencia-docx-e-cli.md",
-      "skills/academico-formatacao-abnt/references/normas-e-regras.md",
-      "skills/academico-formatacao-abnt/references/perfis-abnt-v1.json",
-      "skills/academico-formatacao-abnt/references/roteiro-leitura-manual.md"
+      "skills/formatacao-abnt/SKILL.md",
+      "skills/formatacao-abnt/agents/openai.yaml",
+      "skills/formatacao-abnt/references/conferencia-docx-e-cli.md",
+      "skills/formatacao-abnt/references/normas-e-regras.md",
+      "skills/formatacao-abnt/references/perfis-abnt-v1.json",
+      "skills/formatacao-abnt/references/roteiro-leitura-manual.md"
     ],
     "modified_distributable_files": [
       "README.md",

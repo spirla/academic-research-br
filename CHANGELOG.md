@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.5.0 — 2026-12-03
+
+- As skills perdem o prefixo `academico-`, que repetia o nome do plugin no menu (`academico-digilex:academico-revisao`). Passam a `analise`, `argumento`, `bibliografia`, `debate`, `enfam-organizar`, `escrita`, `fichamento`, `formatacao-abnt`, `grilling`, `passagens-enfam`, `projeto`, `revisao` e `roast`.
+- `academico-configurar` passa a `configurar-academico`, para não colidir com a configuração de outros plugins nos ambientes que não mostram o nome do plugin.
+- Os conjuntos de regras já publicados (`gates-escrita` até a 2.3) ficam como estavam.
+
 ## 3.4.0 — 2026-12-02
 
 - O plugin passa a se chamar `academico-digilex`, no manifesto de cada ambiente, no marketplace e no repositório (`spirla/academico-digilex`). Os agentes do Claude Code passam a `academico-digilex:executor` e `academico-digilex:advisor`.

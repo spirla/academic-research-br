@@ -1,4 +1,0 @@
-interface:
-  display_name: "Grilling acadêmico"
-  short_description: "Pergunta ao pesquisador o que falta decidir"
-  default_prompt: "Use $academico-grilling para delimitar esta ideia com uma pergunta por vez."

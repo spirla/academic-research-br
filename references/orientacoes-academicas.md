@@ -1,6 +1,6 @@
 # Orientações acadêmicas
 
-Preferências do pesquisador que usa o plugin. A skill `academico-configurar` preenche este arquivo; campo vazio se pergunta ao pesquisador. O pedido atual prevalece sobre elas.
+Preferências do pesquisador que usa o plugin. A skill `configurar-academico` preenche este arquivo; campo vazio se pergunta ao pesquisador. O pedido atual prevalece sobre elas.
 
 Se existir `orientacoes-academicas.md` na raiz do segundo cérebro acadêmico do pesquisador, leia aquele arquivo no lugar deste: é o dele, prevalece e não se perde quando o plugin é atualizado.
 

@@ -1,4 +1,0 @@
-interface:
-  display_name: "Fichamento acadêmico"
-  short_description: "Reconstrói a obra por trechos literais na ordem do autor"
-  default_prompt: "Use $academico-fichamento para fichar esta obra ou a base selecionada, com Word e registro conforme o pedido."
