@@ -67,6 +67,15 @@ A pasta de saída traz `codex/`, `claude/`, `antigravity/` e `cursor/`. Instale 
 
 O jeito mais simples é pedir ao próprio assistente: "instale o plugin que está nesta pasta e depois rode a configuração".
 
+### Apostila
+
+A pasta `apostila/` deste repositório publica a apostila "IA no trabalho judicial e acadêmico", em PDF, com o arquivo `versao.json`, que traz a versão, a data e o que mudou. Ao terminar de instalar ou de atualizar o plugin, o assistente confere se o usuário tem a versão vigente:
+
+1. Lê `https://raw.githubusercontent.com/spirla/academico-digilex/main/apostila/versao.json`.
+2. Compara o campo `versao` com o do `versao.json` guardado em `Apostila - IA no trabalho judicial e acadêmico`, na pasta Documentos do usuário.
+3. Se a cópia local faltar ou for mais antiga, baixa da mesma pasta do repositório o PDF indicado em `arquivo`, grava o PDF e o `versao.json` naquela pasta de Documentos e confere que o PDF abre e tem o número de páginas declarado.
+4. Avisa o usuário de que há versão nova da apostila e de que ela já foi baixada, com a versão, a data, o caminho do arquivo e, em uma linha, o que mudou, conforme `novidades`. Com a cópia em dia, informa só a versão e o caminho. Sem rede, diz que não conseguiu conferir e segue.
+
 ## Primeiro uso
 
 Peça a configuração:

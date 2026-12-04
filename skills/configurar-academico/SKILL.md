@@ -1,6 +1,6 @@
 ---
 name: configurar-academico
-description: Configura o plugin acadêmico para quem vai usá-lo — nome completo, cargo, instituição, pastas de notas e de projetos — e forma o segundo cérebro da formação acadêmica, com as matérias e os trabalhos. Use na primeira instalação, quando o pesquisador mudar de instituição, de pasta ou de máquina, ou ao começar uma disciplina ou um trabalho novo.
+description: Configura o plugin acadêmico para quem vai usá-lo — nome completo, cargo, instituição, pastas de notas e de projetos — e forma o segundo cérebro da formação acadêmica, com as matérias e os trabalhos. Use na primeira instalação, depois de atualizar o plugin, quando o pesquisador mudar de instituição, de pasta ou de máquina, ou ao começar uma disciplina ou um trabalho novo.
 ---
 
 # Configuração do plugin acadêmico
@@ -67,6 +67,10 @@ O segundo cérebro é a pasta de notas em que o pesquisador reúne o que a forma
 - ligação para as matérias e os fichamentos de que o trabalho depende.
 
 O manuscrito e o estado do estudo ficam no projeto externo, que `projeto` prepara; o segundo cérebro guarda só o que serve à consulta. Material que o pesquisador já tiver entra por inventário: liste o que existe, proponha o destino de cada item e mova depois da aprovação dele, sem apagar a origem.
+
+## Apostila
+
+Na primeira instalação e depois de cada atualização do plugin, confira a apostila pelo procedimento do [README](../../README.md), `### Apostila`, e dê ao pesquisador o aviso previsto ali.
 
 ## Conferir
 

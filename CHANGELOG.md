@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.6.0 — 2026-12-04
+
+- O repositório passa a publicar a apostila "IA no trabalho judicial e acadêmico" em `apostila/`, com `versao.json`. A pasta fica fora dos pacotes.
+- O README ganha a seção `### Apostila`: ao instalar ou atualizar o plugin, o assistente compara a versão publicada com a cópia do usuário, baixa a nova para a pasta Documentos e avisa o que mudou. `configurar-academico` aplica o mesmo procedimento.
+
 ## 3.5.1 — 2026-12-03
 
 - `enfam-organizar`: nova etapa que liga as disciplinas do curso. O script `ligar_disciplinas.py` grava em cada guia a linha para o índice do curso e para os outros guias e confere o catálogo: link sem destino, nota sem link de entrada, nota sem propriedades, guia fora do índice e arquivo com nome quebrado. Obra ou autor presente em mais de uma disciplina passa a ser registrado nos dois guias.
